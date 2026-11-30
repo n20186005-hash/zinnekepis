@@ -50,7 +50,8 @@ export default async function NearbyPage({ params }: Props) {
   const inArea = places.filter((candidate) => candidate.area === place.area);
   const index = inArea.indexOf(place);
   const related = [...inArea.slice(index + 1), ...inArea.slice(0, index)].slice(0, 3);
-  const pin = encodeURIComponent(`${place.pin}, ${place.street}, 1000 Brussels, Belgium`);
+  const address = `${place.street}, ${place.locality ?? '1000 Brussels'}`;
+  const pin = encodeURIComponent(`${place.pin}, ${address}, Belgium`);
   const mapUrl = `https://www.google.com/maps/search/?api=1&query=${pin}`;
   const directions = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Het Zinneke, Rue des Chartreux 35, 1000 Brussels, Belgium')}&destination=${pin}&travelmode=walking`;
   const regionMap = 'https://www.google.com/maps/search/?api=1&query=Brussels-Capital+Region%2C+Belgium';
@@ -91,7 +92,7 @@ export default async function NearbyPage({ params }: Props) {
           <GuideSection title={t.visit}>{visit}</GuideSection>
           <section className="space-y-3">
             <h2 className="text-2xl font-semibold">{t.route}</h2>
-            <p>{t.address} · {place.street}, 1000 Brussels</p>
+            <p>{t.address} · {address}</p>
             <ul className="flex flex-wrap gap-x-5 gap-y-2">
               <li><a className={external} href={directions}>{t.walk}</a></li>
               <li><a className={external} href="https://www.stib-mivb.be/">{t.transit}</a></li>

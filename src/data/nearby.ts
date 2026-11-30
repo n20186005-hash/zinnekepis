@@ -14,6 +14,7 @@ export type Place = {
   access: Access;
   pin: string;
   street: string;
+  locality?: string;
   source: string;
   manager?: string;
   checked?: string;
