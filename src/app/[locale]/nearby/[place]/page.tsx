@@ -49,7 +49,9 @@ export default async function NearbyPage({ params }: Props) {
   const checked = place.checked ?? originalSourceCheck;
   const inArea = places.filter((candidate) => candidate.area === place.area);
   const index = inArea.indexOf(place);
-  const related = [...inArea.slice(index + 1), ...inArea.slice(0, index)].slice(0, 3);
+  const related = [...inArea.slice(index + 1), ...inArea.slice(0, index)]
+    .filter((candidate) => candidate.showInRelated !== false)
+    .slice(0, 3);
   const address = `${place.street}, ${place.locality ?? '1000 Brussels'}`;
   const pin = encodeURIComponent(`${place.pin}, ${address}, Belgium`);
   const mapUrl = `https://www.google.com/maps/search/?api=1&query=${pin}`;

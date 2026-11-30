@@ -15,6 +15,7 @@ export type Place = {
   pin: string;
   street: string;
   locality?: string;
+  showInRelated?: boolean;
   source: string;
   manager?: string;
   checked?: string;
