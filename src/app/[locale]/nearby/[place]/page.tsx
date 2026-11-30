@@ -11,7 +11,7 @@ import { routing, type Locale } from '@/i18n/routing';
 import { hreflangAlternates, localizedPath } from '@/lib/site';
 
 type Props = { params: Promise<{ locale: string; place: string }> };
-const checked = '2026-11-20';
+const originalSourceCheck = '2026-11-20';
 
 function resolve(locale: string, slug: string) {
   const place = placesBySlug.get(slug);
@@ -46,6 +46,7 @@ export default async function NearbyPage({ params }: Props) {
   setRequestLocale(locale);
   const [name, introduction, history, highlights, visit, photos] = place.copy[locale];
   const t = labels[locale];
+  const checked = place.checked ?? originalSourceCheck;
   const inArea = places.filter((candidate) => candidate.area === place.area);
   const index = inArea.indexOf(place);
   const related = [...inArea.slice(index + 1), ...inArea.slice(0, index)].slice(0, 3);
@@ -62,7 +63,7 @@ export default async function NearbyPage({ params }: Props) {
         <section className="px-4 pb-12 pt-24 text-white" style={{background: 'var(--color-nature-800)'}}>
           <div className="mx-auto max-w-5xl">
             <nav className="mb-6 text-sm"><Link className="underline" href={`/${locale}#nearby`}>{t.back}</Link> · {t.areas[place.area]}</nav>
-            <div className="grid items-center gap-8 md:grid-cols-2">
+            <div className={place.photo === null ? "max-w-3xl" : "grid items-center gap-8 md:grid-cols-2"}>
               <div>
                 <h1 className="text-4xl font-bold leading-tight sm:text-5xl">{name}</h1>
                 <p className="mt-4 max-w-xl text-lg leading-relaxed">{introduction}</p>
@@ -70,7 +71,7 @@ export default async function NearbyPage({ params }: Props) {
               </div>
               {place.photo ? (
                 <NearbyPhoto key={place.photo.url} photo={place.photo} name={name} pending={t.placeholder} thumbnail={t.thumbnail} />
-              ) : (
+              ) : place.photo === null ? null : (
                 <div className="grid min-h-32 place-items-center rounded-lg border border-dashed border-white/40 p-6 text-sm">
                   {t.placeholder}
                 </div>

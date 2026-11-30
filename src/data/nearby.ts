@@ -2,6 +2,7 @@ import type { Locale } from '@/i18n/routing';
 import { centralPlaces } from './nearby-central';
 import { upperPlaces } from './nearby-upper';
 import { outerPlaces } from './nearby-outer';
+import { northernCentrePlaces } from './nearby-northern-centre';
 
 export type Area = 'west' | 'centre' | 'upper' | 'marolles';
 export type Access = 'outdoors' | 'venue' | 'worship' | 'mixed';
@@ -15,12 +16,13 @@ export type Place = {
   street: string;
   source: string;
   manager?: string;
-  photo?: Photo;
+  checked?: string;
+  photo?: Photo | null;
   copy: Record<Locale, Copy>;
 };
 
 export const areas: readonly Area[] = ['west', 'centre', 'upper', 'marolles'];
-export const places: readonly Place[] = [...centralPlaces, ...upperPlaces, ...outerPlaces];
+export const places: readonly Place[] = [...centralPlaces, ...upperPlaces, ...outerPlaces, ...northernCentrePlaces];
 export const placesBySlug = new Map(places.map((place) => [place.slug, place]));
 
 export function nearbyPath(place: Place) {
