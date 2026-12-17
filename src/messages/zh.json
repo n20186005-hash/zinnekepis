@@ -1023,17 +1023,17 @@
     },
     "jeannekeRoute": {
       "pageTitle": "小便犬到小便女童：步行路线、距离与时间",
-      "pageDescription": "Zinneke Pis 与布鲁塞尔 Jeanneke Pis 之间的距离及走法：经小便童的路线，约 0.8 公里、10–12 分钟，附逐段指引。",
+      "pageDescription": "从撒尿小狗步行约 10 分钟，经 Rue de la Fourche 和 Rue des Bouchers 到撒尿小妹，附巷口转向、步行区提示和喷泉位置。",
       "title": "从 Zinneke Pis 步行到 Jeanneke Pis",
-      "intro": "Zinneke Pis 和 Jeanneke Pis 是布鲁塞尔三座小便雕像中最安静的两座，相距很近，可以用一次短步行串联。顺路会经过小便童。",
+      "intro": "从撒尿小狗到撒尿小妹，直达路线约 700 米。喷泉藏在 Rue des Bouchers 旁的 Impasse de la Fidélité 小巷里。",
       "sections": [
         {
           "title": "路线",
-          "body": "从撒尿小狗雕像往证券交易所步行。 穿过安斯帕赫大道，按地图走向屠夫街。 在屠夫街上寻找忠诚小巷的入口。"
+          "body": "地图可能在巷口前的 Rue des Bouchers 提示通行受限。这一段属于步行区。沿两侧露天座位之间的通道走，如有临时封闭，请遵守现场标志。"
         },
         {
           "title": "在小便女童处能看到什么",
-          "body": "Jeanneke Pis 比小便童小得多，也安静得多。她藏在一条窄巷中的低矮台座上——即使走对了街也可能错过。请寻找小巷入口，而不是寻找人群。\n\n小巷是公共通道，全天开放、免费参观。"
+          "body": "喷泉位置较低，靠着巷内的墙。留意铁栏，拍照时给来往行人留出空间。"
         },
         {
           "title": "串联三座小便雕像",
@@ -1041,22 +1041,22 @@
         }
       ],
       "steps": [
-        "从撒尿小狗雕像往证券交易所步行。",
-        "穿过安斯帕赫大道，按地图走向屠夫街。",
-        "在屠夫街上寻找忠诚小巷的入口。"
+        "从撒尿小狗出发，左转进入 Rue des Poissonniers，再右转进入 Rue du Marché aux Poulets。",
+        "穿过 Boulevard Anspach，沿 Rue du Marché aux Herbes 继续走，左转进入 Rue de la Fourche。",
+        "右转进入 Rue des Bouchers，走约 30 米后左转进 Impasse de la Fidélité，再走约 30 米就到喷泉。"
       ],
       "facts": [
         {
           "label": "步行距离",
-          "value": "从 Rue des Chartreux 35 号到 Impasse de la Fidélité 约 0.8 公里"
+          "value": "约 700 米"
         },
         {
           "label": "步行时间",
-          "value": "正常步速约 10–12 分钟"
+          "value": "约 10 分钟"
         },
         {
           "label": "途经",
-          "value": "小便童——两座雕像相距约 2–3 分钟"
+          "value": "Rue de la Fourche / Greepstraat"
         },
         {
           "label": "难度",
@@ -1070,11 +1070,11 @@
       "faq": [
         {
           "question": "Zinneke Pis 离 Jeanneke Pis 有多远？",
-          "answer": "约 0.8 公里，经小便童步行约 10–12 分钟。"
+          "answer": "约 700 米 · 约 10 分钟"
         },
         {
           "question": "必须经过小便童吗？",
-          "answer": "不必停留，但自然路线会经过它的街角——两座雕像只隔 2–3 分钟。"
+          "answer": "不用。直达路线经过 Rue de la Fourche，若想顺路看撒尿小童，请另留时间。"
         },
         {
           "question": "Jeanneke Pis 具体在哪里？",
@@ -1082,11 +1082,15 @@
         },
         {
           "question": "路线适合轮椅吗？",
-          "answer": "街道平坦且有铺设，但有些路段狭窄拥挤。小巷本身是公共通道。"
+          "answer": "直达路线总体平缓，但石板路、露天座位和人流会影响轮椅通行，尤其是巷口一段。"
         },
         {
           "question": "可以一次走完三座小便雕像吗？",
           "answer": "可以。大广场 → 小便童 → 小便女童 → Het Zinneke → 大广场约 2 公里，需 45–60 分钟。"
+        },
+        {
+          "question": "巷口封闭时怎么办？",
+          "answer": "查看 Rue des Bouchers 路口的告示。如通道临时封闭，请改时再来。这条巷子的另一端没有出口。"
         }
       ],
       "related": [

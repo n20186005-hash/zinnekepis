@@ -1023,17 +1023,17 @@
     },
     "jeannekeRoute": {
       "pageTitle": "Zinneke Pis to Jeanneke Pis: Walking Route, Distance and Time",
-      "pageDescription": "How far Zinneke Pis is from Jeanneke Pis in Brussels and how to walk it: the route via Manneken Pis, about 0.8 km and 10–12 minutes, with step-by-step directions.",
+      "pageDescription": "Walk from Zinneke Pis to Jeanneke Pis in about 10 minutes via Rue de la Fourche. Find the narrow alley off Rue des Bouchers and the fountain inside.",
       "title": "Zinneke Pis to Jeanneke Pis on Foot",
-      "intro": "Zinneke Pis and Jeanneke Pis are the two quietest of Brussels' three Pis statues, and they are close enough to link in one short walk. The natural route passes Manneken Pis on the way.",
+      "intro": "The direct walk covers about 700 metres. Look for the turn into Impasse de la Fidélité, where the fountain sits just off Rue des Bouchers.",
       "sections": [
         {
           "title": "The route",
-          "body": "From Het Zinneke, head back towards the Bourse. Cross Boulevard Anspach and follow the map towards Rue des Bouchers. Look for Impasse de la Fidélité off Rue des Bouchers."
+          "body": "Maps may flag the stretch of Rue des Bouchers ahead of the alley. This is a pedestrian area. Keep to the passage between the terraces and follow any temporary closures."
         },
         {
           "title": "What to expect at Jeanneke Pis",
-          "body": "Jeanneke Pis is smaller and far less visited than Manneken Pis. She sits in a narrow alley on a low base, so she is easy to miss even when you are in the right street. Look for the alley entrance rather than scanning for a crowd.\n\nThe alley is a public passage, open at all hours and free to visit."
+          "body": "The fountain is low against the wall. Look for the grille in the alley and leave room for people to pass."
         },
         {
           "title": "Combining all three Pis statues",
@@ -1041,22 +1041,22 @@
         }
       ],
       "steps": [
-        "From Het Zinneke, head back towards the Bourse.",
-        "Cross Boulevard Anspach and follow the map towards Rue des Bouchers.",
-        "Look for Impasse de la Fidélité off Rue des Bouchers."
+        "From Het Zinneke, turn left onto Rue des Poissonniers, then right onto Rue du Marché aux Poulets.",
+        "Cross Boulevard Anspach and continue onto Rue du Marché aux Herbes. Turn left onto Rue de la Fourche.",
+        "Turn right onto Rue des Bouchers. After about 30 metres, turn left into Impasse de la Fidélité and walk about 30 metres to the fountain."
       ],
       "facts": [
         {
           "label": "Walking distance",
-          "value": "About 0.8 km from Rue des Chartreux 35 to the Impasse de la Fidélité"
+          "value": "About 700 m"
         },
         {
           "label": "Walking time",
-          "value": "About 10–12 minutes at a normal pace"
+          "value": "About 10 minutes"
         },
         {
           "label": "Via",
-          "value": "Manneken Pis — the two statues are about 2–3 minutes apart"
+          "value": "Rue de la Fourche / Greepstraat"
         },
         {
           "label": "Difficulty",
@@ -1070,11 +1070,11 @@
       "faq": [
         {
           "question": "How far is Zinneke Pis from Jeanneke Pis?",
-          "answer": "About 0.8 km, or 10–12 minutes on foot via Manneken Pis."
+          "answer": "About 700 m · About 10 minutes"
         },
         {
           "question": "Do I have to pass Manneken Pis?",
-          "answer": "You do not have to stop, but the natural route passes its corner — the two statues are only 2–3 minutes apart."
+          "answer": "No. The direct walk follows Rue de la Fourche. Allow extra time if you want to visit Manneken Pis too."
         },
         {
           "question": "Where exactly is Jeanneke Pis?",
@@ -1082,11 +1082,15 @@
         },
         {
           "question": "Is the route wheelchair accessible?",
-          "answer": "The streets are flat and paved, though busy and narrow in places. The alley itself is a public passage."
+          "answer": "The direct route is mostly level. Cobbles, terraces and crowds can narrow the passage, so clear space for a wheelchair can vary."
         },
         {
           "question": "Can I see all three Pis statues in one walk?",
           "answer": "Yes. Grand Place → Manneken Pis → Jeanneke Pis → Het Zinneke → Grand Place is roughly 2 km and takes 45–60 minutes."
+        },
+        {
+          "question": "What if the alley is closed?",
+          "answer": "Check the signs at the junction with Rue des Bouchers. If access is blocked, come back later. There is no through route at the far end."
         }
       ],
       "related": [

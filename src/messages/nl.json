@@ -1023,17 +1023,17 @@
     },
     "jeannekeRoute": {
       "pageTitle": "Van Zinneke Pis naar Jeanneke Pis: wandelroute, afstand en tijd",
-      "pageDescription": "Hoe ver Zinneke Pis van Jeanneke Pis in Brussel ligt en hoe je erloopt: de route via Manneken Pis, ongeveer 0,8 km en 10-12 minuten, met stapsgewijze aanwijzingen.",
+      "pageDescription": "Wandel in ongeveer tien minuten van Zinneke Pis naar Jeanneke Pis via de Greepstraat. Vind de ingang van de Getrouwheidsgang aan de Beenhouwersstraat.",
       "title": "Van Zinneke Pis naar Jeanneke Pis te voet",
-      "intro": "Zinneke Pis en Jeanneke Pis zijn de twee rustigste van de drie Brusselse Pis-beelden, en ze liggen dicht genoeg bij elkaar voor een korte wandeling. De natuurlijke route loopt langs Manneken Pis.",
+      "intro": "De directe wandeling is ongeveer 700 meter lang. De fontein staat in de Getrouwheidsgang, een steegje aan de Beenhouwersstraat.",
       "sections": [
         {
           "title": "De route",
-          "body": "Loop vanaf Het Zinneke richting de Beurs. Steek de Anspachlaan over en volg de kaart naar de Beenhouwersstraat. Zoek de Getrouwheidsgang aan de Beenhouwersstraat."
+          "body": "De kaart kan een beperking aangeven in de Beenhouwersstraat vlak voor de steeg. Dit is voetgangersgebied. Volg de doorgang tussen de terrassen en respecteer tijdelijke afsluitingen."
         },
         {
           "title": "Wat je bij Jeanneke Pis verwacht",
-          "body": "Jeanneke Pis is kleiner en veel minder bezocht dan Manneken Pis. Ze staat in een smalle steeg op een lage voet - makkelijk te missen, zelfs als je in de juiste straat bent. Zoek de ingang van de steeg in plaats van naar een menigte te speuren.\n\nDe steeg is een openbare doorgang, altijd toegankelijk en gratis te bezoeken."
+          "body": "De fontein staat laag tegen de muur. Kijk uit naar het hek in de steeg en laat ruimte voor voorbijgangers."
         },
         {
           "title": "Alle drie de Pis-beelden combineren",
@@ -1041,22 +1041,22 @@
         }
       ],
       "steps": [
-        "Loop vanaf Het Zinneke richting de Beurs.",
-        "Steek de Anspachlaan over en volg de kaart naar de Beenhouwersstraat.",
-        "Zoek de Getrouwheidsgang aan de Beenhouwersstraat."
+        "Sla vanaf Het Zinneke links de Visverkopersstraat in en daarna rechts de Kiekenmarkt op.",
+        "Steek de Anspachlaan over en loop door naar de Grasmarkt. Sla links de Greepstraat in.",
+        "Sla rechts de Beenhouwersstraat in. Neem na ongeveer 30 meter links de Getrouwheidsgang en loop nog zo’n 30 meter tot de fontein."
       ],
       "facts": [
         {
           "label": "Wandelafstand",
-          "value": "Ongeveer 0,8 km van de Kartuizersstraat 35 naar de Impasse de la Fidélité"
+          "value": "Ongeveer 700 m"
         },
         {
           "label": "Wandeltijd",
-          "value": "Ongeveer 10-12 minuten op normaal tempo"
+          "value": "Ongeveer 10 minuten"
         },
         {
           "label": "Via",
-          "value": "Manneken Pis - de twee beelden liggen 2-3 minuten uit elkaar"
+          "value": "Rue de la Fourche / Greepstraat"
         },
         {
           "label": "Moeilijkheid",
@@ -1070,11 +1070,11 @@
       "faq": [
         {
           "question": "Hoe ver is Zinneke Pis van Jeanneke Pis?",
-          "answer": "Ongeveer 0,8 km, of 10-12 minuten te voet via Manneken Pis."
+          "answer": "Ongeveer 700 m · Ongeveer 10 minuten"
         },
         {
           "question": "Moet ik langs Manneken Pis?",
-          "answer": "Je hoeft niet te stoppen, maar de natuurlijke route komt langs de hoek - de twee beelden liggen slechts 2-3 minuten uit elkaar."
+          "answer": "Nee. De directe route loopt door de Greepstraat. Reken op extra tijd voor een bezoek aan Manneken Pis."
         },
         {
           "question": "Waar staat Jeanneke Pis precies?",
@@ -1082,11 +1082,15 @@
         },
         {
           "question": "Is de route toegankelijk voor rolstoelen?",
-          "answer": "De straten zijn vlak en geplaveid, maar druk en smal op plaatsen. De steeg zelf is een openbare doorgang."
+          "answer": "De route is grotendeels vlak. Kasseien, terrassen en drukte kunnen de doorgang met een rolstoel bemoeilijken."
         },
         {
           "question": "Kan ik alle drie de Pis-beelden in een wandeling zien?",
           "answer": "Ja. Grote Markt - Manneken Pis - Jeanneke Pis - Het Zinneke - Grote Markt is ongeveer 2 km en duurt 45-60 minuten."
+        },
+        {
+          "question": "Wat als de steeg afgesloten is?",
+          "answer": "Kijk naar de borden aan de Beenhouwersstraat. Kom later terug als de doorgang dicht is. De steeg loopt dood."
         }
       ],
       "related": [

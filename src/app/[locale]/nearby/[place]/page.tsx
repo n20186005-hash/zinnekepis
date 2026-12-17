@@ -56,7 +56,8 @@ export default async function NearbyPage({ params }: Props) {
   const pin = encodeURIComponent(place.mapQuery ?? `${place.pin}, ${address}, Belgium`);
   const mapUrl = `https://www.google.com/maps/search/?api=1&query=${pin}`;
   const walkTo = (destination: string) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Het Zinneke, Rue des Chartreux 35, 1000 Brussels, Belgium')}&destination=${destination}&travelmode=walking`;
-  const directions = walkTo(place.walkQuery ? encodeURIComponent(place.walkQuery) : pin);
+  const via = place.walkVia ? `&waypoints=${encodeURIComponent(place.walkVia)}` : '';
+  const directions = walkTo(place.walkQuery ? encodeURIComponent(place.walkQuery) : pin) + via;
   const regionMap = 'https://www.google.com/maps/search/?api=1&query=Brussels-Capital+Region%2C+Belgium';
   const external = 'font-medium underline underline-offset-4';
 

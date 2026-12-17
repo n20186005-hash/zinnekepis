@@ -1023,17 +1023,17 @@
     },
     "jeannekeRoute": {
       "pageTitle": "De Zinneke Pis à Jeanneke Pis : itinéraire, distance et temps",
-      "pageDescription": "Quelle distance sépare Zinneke Pis de Jeanneke Pis à Bruxelles et comment y aller : l'itinéraire via Manneken Pis, environ 0,8 km et 10 à 12 minutes, avec des indications étape par étape.",
+      "pageDescription": "À pied de Zinneke Pis à Jeanneke Pis en dix minutes environ par la rue de la Fourche. Repérez l’impasse de la Fidélité depuis la rue des Bouchers.",
       "title": "De Zinneke Pis à Jeanneke Pis à pied",
-      "intro": "Zinneke Pis et Jeanneke Pis sont les deux statues les plus calmes des trois « pis » bruxellois, et elles sont assez proches pour se rejoindre en une courte marche. L'itinéraire naturel passe par Manneken Pis.",
+      "intro": "Le trajet direct fait environ 700 mètres. La fontaine se cache dans l’impasse de la Fidélité, juste à côté de la rue des Bouchers.",
       "sections": [
         {
           "title": "L'itinéraire",
-          "body": "Depuis Het Zinneke, revenez vers la Bourse. Traversez le boulevard Anspach et suivez la carte jusqu’à la rue des Bouchers. Repérez l’impasse de la Fidélité qui débouche dans la rue des Bouchers."
+          "body": "La carte peut signaler un accès limité rue des Bouchers avant l’impasse. Ce tronçon est piéton. Gardez le passage entre les terrasses et respectez les fermetures temporaires."
         },
         {
           "title": "À quoi s'attendre chez Jeanneke Pis",
-          "body": "Jeanneke Pis est plus petite et beaucoup moins visitée que Manneken Pis. Elle se trouve dans une ruelle étroite, sur un socle bas — facile à manquer même quand on est dans la bonne rue. Cherchez l'entrée de l'impasse plutôt qu'une foule.\n\nL'impasse est un passage public, ouvert à toute heure et gratuit."
+          "body": "La fontaine est placée bas contre le mur. Repérez la grille dans l’impasse et laissez de la place aux passants."
         },
         {
           "title": "Combiner les trois statues",
@@ -1041,22 +1041,22 @@
         }
       ],
       "steps": [
-        "Depuis Het Zinneke, revenez vers la Bourse.",
-        "Traversez le boulevard Anspach et suivez la carte jusqu’à la rue des Bouchers.",
-        "Repérez l’impasse de la Fidélité qui débouche dans la rue des Bouchers."
+        "Depuis Het Zinneke, tournez à gauche rue des Poissonniers, puis à droite rue du Marché aux Poulets.",
+        "Traversez le boulevard Anspach et continuez rue du Marché aux Herbes. Tournez à gauche rue de la Fourche.",
+        "Tournez à droite rue des Bouchers. Après environ 30 mètres, prenez à gauche l’impasse de la Fidélité et avancez encore une trentaine de mètres jusqu’à la fontaine."
       ],
       "facts": [
         {
           "label": "Distance à pied",
-          "value": "Environ 0,8 km de la rue des Chartreux 35 à l'impasse de la Fidélité"
+          "value": "Environ 700 m"
         },
         {
           "label": "Temps de marche",
-          "value": "Environ 10 à 12 minutes à allure normale"
+          "value": "Environ 10 minutes"
         },
         {
           "label": "En passant par",
-          "value": "Manneken Pis — les deux statues sont à 2 à 3 minutes l'une de l'autre"
+          "value": "Rue de la Fourche / Greepstraat"
         },
         {
           "label": "Difficulté",
@@ -1070,11 +1070,11 @@
       "faq": [
         {
           "question": "Quelle distance sépare Zinneke Pis de Jeanneke Pis ?",
-          "answer": "Environ 0,8 km, soit 10 à 12 minutes de marche via Manneken Pis."
+          "answer": "Environ 700 m · Environ 10 minutes"
         },
         {
           "question": "Faut-il passer par Manneken Pis ?",
-          "answer": "Pas obligatoirement, mais l'itinéraire naturel passe à son coin — les deux statues ne sont qu'à 2 ou 3 minutes l'une de l'autre."
+          "answer": "Non. Le trajet direct passe par la rue de la Fourche. Prévoyez plus de temps pour ajouter Manneken Pis."
         },
         {
           "question": "Où se trouve exactement Jeanneke Pis ?",
@@ -1082,11 +1082,15 @@
         },
         {
           "question": "L'itinéraire est-il accessible en fauteuil roulant ?",
-          "answer": "Les rues sont plates et pavées, mais parfois étroites et fréquentées. L'impasse elle-même est un passage public."
+          "answer": "Le trajet est presque plat. Les pavés, les terrasses et la foule peuvent compliquer le passage en fauteuil roulant."
         },
         {
           "question": "Peut-on voir les trois statues en une seule marche ?",
           "answer": "Oui. Grand-Place → Manneken Pis → Jeanneke Pis → Het Zinneke → Grand-Place fait environ 2 km et prend 45 à 60 minutes."
+        },
+        {
+          "question": "Que faire si l’impasse est fermée ?",
+          "answer": "Vérifiez les panneaux à l’angle de la rue des Bouchers. Si le passage est fermé, revenez plus tard. L’impasse est sans issue."
         }
       ],
       "related": [

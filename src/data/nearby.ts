@@ -17,6 +17,7 @@ export type Place = {
   mapQuery?: string;
   /** Use a public approach if routing to the building sends walkers to a side street. */
   walkQuery?: string;
+  walkVia?: string;
   arrival?: Record<Locale, string>;
   ticketDesk?: { address: string; label: Record<Locale, string> };
   street: string;

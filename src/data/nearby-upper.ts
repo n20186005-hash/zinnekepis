@@ -195,10 +195,16 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'museum-of-natural-sciences', area: 'upper', access: 'venue',
+    arrival: {
+      en: 'From Chaussée de Wavre, turn left onto Rue Vautier. Stay on the pavement to number 29 and follow the museum signs on the right. If Maps flags the last few metres, use the signed visitor path and keep clear of the car park barrier.',
+      fr: 'Depuis la chaussée de Wavre, tournez à gauche rue Vautier. Suivez le trottoir jusqu’au 29 et repérez les panneaux du musée à droite. Si la carte signale un accès limité à l’arrivée, prenez le chemin indiqué pour les visiteurs et restez à l’écart de la barrière du parking.',
+      nl: 'Sla vanaf de Waversesteenweg links de Vautierstraat in. Volg het voetpad tot nummer 29 en let rechts op de museumborden. Meldt de kaart een beperking op het laatste stukje, volg dan de bezoekersroute en blijf weg van de slagboom van de parking.',
+      zh: '从 Chaussée de Wavre 左转进入 Rue Vautier，沿人行道走到 29 号，看右侧博物馆标志。若地图提示最后几米通行受限，请沿游客指示步行入馆，避开停车场道闸。',
+    },
     pin: 'Museum of Natural Sciences / Institut des Sciences naturelles', street: 'Rue Vautier 29',
     source: 'https://www.naturalsciences.be/en/museum',
     manager: 'Royal Belgian Institute of Natural Sciences / Institut royal des Sciences naturelles de Belgique / Koninklijk Belgisch Instituut voor Natuurwetenschappen',
-    checked: '2026-11-29',
+    checked: '2026-12-17',
     photo: null,
     copy: {
       en: [
@@ -689,10 +695,17 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'autoworld-brussels', area: 'upper', access: 'venue',
+    walkVia: 'Arcades du Cinquantenaire, Bruxelles',
+    arrival: {
+      en: 'From Rue de la Loi, take the park paths towards the triumphal arch. On the car-free esplanade, follow the Autoworld signs to the museum entrance at number 11. If an event blocks the crossing, use the signed pedestrian diversion. Do not use the vehicle barriers.',
+      fr: 'Depuis la rue de la Loi, suivez les allées du parc vers les arcades. Sur l’esplanade sans voitures, suivez les panneaux Autoworld jusqu’à l’entrée du musée au 11. Si un événement bloque le passage, empruntez la déviation piétonne indiquée et évitez les barrières pour véhicules.',
+      nl: 'Volg vanaf de Wetstraat de parkpaden naar de triomfboog. Volg op de autovrije esplanade de borden naar de museumingang van Autoworld op nummer 11. Is de doorgang afgesloten voor een evenement, volg dan de omleiding voor voetgangers en vermijd de slagbomen voor voertuigen.',
+      zh: '从 Rue de la Loi 沿公园步道走向凯旋门。到无车广场后，跟随 Autoworld 标志步行至 11 号博物馆入口。若活动临时封路，按行人绕行标志走，避开车辆道闸。',
+    },
     pin: 'Autoworld Brussels, museum entrance', street: 'Parc du Cinquantenaire 11',
     source: 'https://www.autoworld.be/en/plan-your-visit',
     manager: 'Autoworld ASBL / VZW',
-    checked: '2026-11-29',
+    checked: '2026-12-17',
     photo: null,
     copy: {
       en: [
