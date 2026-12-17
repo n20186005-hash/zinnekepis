@@ -347,6 +347,7 @@
     ]
   },
   "footer": {
+    "municipalitiesUrl": "https://be.brussels/en/about-region/structure-and-organisations/local-authorities-and-municipalities/municipalities",
     "tourismUrl": "https://www.visit.brussels/en/visitors",
     "rights": "© 2026 独立经营的 Zinneke Pis 旅游信息项目 · 保留所有权利。",
     "privacy": "隐私政策",
@@ -355,7 +356,7 @@
     "officialResourcesTitle": "官方与参考来源",
     "officialLinks": {
       "belgium": "比利时",
-      "brussels": "布鲁塞尔市",
+      "brussels": "布鲁塞尔市镇名录",
       "brusselsRegion": "布鲁塞尔首都大区",
       "visitBrussels": "Visit Brussels",
       "belgiumDiplomacy": "比利时外交部门"
@@ -451,8 +452,8 @@
         "url": "/zinneke-pis-to-manneken-pis"
       },
       {
-        "name": "布鲁塞尔市立博物馆（官方网站）",
-        "url": "https://www.brusselscitymuseum.brussels/"
+        "name": "布鲁塞尔市立博物馆（旅游局介绍）",
+        "url": "https://www.visit.brussels/en/visitors/venue-details.Museum-of-the-City-of-Brussels.231543"
       }
     ],
     "tours": [
@@ -469,8 +470,8 @@
         "url": "https://maps.app.goo.gl/JYWuyur9ydE1bJCF7"
       },
       {
-        "name": "布鲁塞尔市政府官方网站",
-        "url": "https://www.brussels.be/"
+        "name": "布鲁塞尔首都大区官方市镇名录",
+        "url": "https://be.brussels/en/about-region/structure-and-organisations/local-authorities-and-municipalities/municipalities"
       }
     ]
   },

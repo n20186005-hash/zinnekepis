@@ -1273,9 +1273,9 @@ export const upperPlaces: Place[] = [
     slug: 'bois-de-la-cambre', area: 'upper', access: 'outdoors',
     pin: 'Bois de la Cambre entrance, Pavillon Blanc', street: 'Avenue de Diane at Avenue Lloyd George',
     showInRelated: false,
-    source: 'https://www.bruxelles.be/circulation-bois-de-la-cambre',
+    source: 'https://www.visit.brussels/en/visitors/venue-details.The-Bois-de-la-Cambre.230548',
     manager: 'Ville de Bruxelles / Stad Brussel',
-    checked: '2026-11-30',
+    checked: '2026-12-17',
     photo: null,
     copy: {
       en: [

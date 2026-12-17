@@ -347,6 +347,7 @@
     ]
   },
   "footer": {
+    "municipalitiesUrl": "https://be.brussels/fr/propos-de-la-region/structure-et-organisation/cpas-communes-et-pouvoirs-locaux/les-communes",
     "tourismUrl": "https://www.visit.brussels/fr/visiteurs",
     "rights": "© 2026 Projet d'information indépendant sur Zinneke Pis · Tous droits réservés.",
     "privacy": "Politique de confidentialité",
@@ -355,7 +356,7 @@
     "officialResourcesTitle": "Sources officielles et de référence",
     "officialLinks": {
       "belgium": "Belgique",
-      "brussels": "Ville de Bruxelles",
+      "brussels": "Communes de Bruxelles",
       "brusselsRegion": "Région de Bruxelles-Capitale",
       "visitBrussels": "Visit Brussels",
       "belgiumDiplomacy": "Diplomatie belge"
@@ -451,8 +452,8 @@
         "url": "/zinneke-pis-to-manneken-pis"
       },
       {
-        "name": "Musée de la Ville de Bruxelles (site officiel)",
-        "url": "https://www.brusselscitymuseum.brussels/"
+        "name": "Musée de la Ville de Bruxelles sur visit.brussels",
+        "url": "https://www.visit.brussels/en/visitors/venue-details.Museum-of-the-City-of-Brussels.231543"
       }
     ],
     "tours": [
@@ -469,8 +470,8 @@
         "url": "https://maps.app.goo.gl/JYWuyur9ydE1bJCF7"
       },
       {
-        "name": "Site officiel de la Ville de Bruxelles",
-        "url": "https://www.brussels.be/"
+        "name": "Annuaire des communes de la Région de Bruxelles-Capitale",
+        "url": "https://be.brussels/fr/propos-de-la-region/structure-et-organisation/cpas-communes-et-pouvoirs-locaux/les-communes"
       }
     ]
   },

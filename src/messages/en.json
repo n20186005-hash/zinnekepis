@@ -347,6 +347,7 @@
     ]
   },
   "footer": {
+    "municipalitiesUrl": "https://be.brussels/en/about-region/structure-and-organisations/local-authorities-and-municipalities/municipalities",
     "tourismUrl": "https://www.visit.brussels/en/visitors",
     "rights": "© 2026 Independent visitor information project for Zinneke Pis · All rights reserved.",
     "privacy": "Privacy Policy",
@@ -355,7 +356,7 @@
     "officialResourcesTitle": "Official and reference sources",
     "officialLinks": {
       "belgium": "Belgium",
-      "brussels": "City of Brussels",
+      "brussels": "Brussels municipalities",
       "brusselsRegion": "Brussels-Capital Region",
       "visitBrussels": "Visit Brussels",
       "belgiumDiplomacy": "Belgian diplomacy"
@@ -451,8 +452,8 @@
         "url": "/zinneke-pis-to-manneken-pis"
       },
       {
-        "name": "Brussels City Museum (official site)",
-        "url": "https://www.brusselscitymuseum.brussels/"
+        "name": "Brussels City Museum on visit.brussels",
+        "url": "https://www.visit.brussels/en/visitors/venue-details.Museum-of-the-City-of-Brussels.231543"
       }
     ],
     "tours": [
@@ -469,8 +470,8 @@
         "url": "https://maps.app.goo.gl/JYWuyur9ydE1bJCF7"
       },
       {
-        "name": "City of Brussels official site",
-        "url": "https://www.brussels.be/"
+        "name": "Municipal directory of the Brussels-Capital Region",
+        "url": "https://be.brussels/en/about-region/structure-and-organisations/local-authorities-and-municipalities/municipalities"
       }
     ]
   },

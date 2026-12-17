@@ -26,7 +26,7 @@ export default function Footer() {
               <a href="https://www.belgium.be/" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
                 {t('officialLinks.belgium')}
               </a>
-              <a href="https://www.brussels.be/" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
+              <a href={t('municipalitiesUrl')} target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
                 {t('officialLinks.brussels')}
               </a>
               <a href={`https://be.brussels/${regionLang}`} target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>

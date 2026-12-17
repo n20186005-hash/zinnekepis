@@ -347,6 +347,7 @@
     ]
   },
   "footer": {
+    "municipalitiesUrl": "https://be.brussels/nl/node/611",
     "tourismUrl": "https://www.visit.brussels/nl/bezoekers",
     "rights": "© 2026 Onafhankelijk bezoekersinformatieproject over Zinneke Pis · Alle rechten voorbehouden.",
     "privacy": "Privacybeleid",
@@ -355,7 +356,7 @@
     "officialResourcesTitle": "Officiële en referentiebronnen",
     "officialLinks": {
       "belgium": "België",
-      "brussels": "Stad Brussel",
+      "brussels": "Brusselse gemeenten",
       "brusselsRegion": "Brussels Hoofstedelijk Gewest",
       "visitBrussels": "Visit Brussels",
       "belgiumDiplomacy": "Belgische diplomatie"
@@ -451,8 +452,8 @@
         "url": "/zinneke-pis-to-manneken-pis"
       },
       {
-        "name": "Brussels City Museum (officiële site)",
-        "url": "https://www.brusselscitymuseum.brussels/"
+        "name": "Museum van de Stad Brussel op visit.brussels",
+        "url": "https://www.visit.brussels/en/visitors/venue-details.Museum-of-the-City-of-Brussels.231543"
       }
     ],
     "tours": [
@@ -469,8 +470,8 @@
         "url": "https://maps.app.goo.gl/JYWuyur9ydE1bJCF7"
       },
       {
-        "name": "Officiële site van de Stad Brussel",
-        "url": "https://www.brussels.be/"
+        "name": "Gemeenten van het Brussels Hoofdstedelijk Gewest",
+        "url": "https://be.brussels/nl/node/611"
       }
     ]
   },
