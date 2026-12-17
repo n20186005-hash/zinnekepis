@@ -127,6 +127,7 @@ export const centralPlaces: Place[] = [
   },
   {
     slug: 'brussels-bourse', area: 'centre', access: 'mixed',
+    mapQuery: 'Bourse de Bruxelles, 1000 Bruxelles, Belgique',
     pin: 'Bourse de Bruxelles', street: 'Place de la Bourse',
     source: 'https://www.visit.brussels/en/visitors/venue-details.Bourse-Brussels.50000495', checked: '2026-12-17', manager: 'Ville de Bruxelles / Stad Brussel',
     photo: {url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Front_of_Brussels_Stock_Exchange_2023.jpg/1280px-Front_of_Brussels_Stock_Exchange_2023.jpg', source: 'https://commons.wikimedia.org/wiki/File:Front_of_Brussels_Stock_Exchange_2023.jpg', credit: 'Guy Delsaut'},

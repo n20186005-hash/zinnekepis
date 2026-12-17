@@ -53,7 +53,7 @@ export default async function NearbyPage({ params }: Props) {
     .filter((candidate) => candidate.showInRelated !== false)
     .slice(0, 3);
   const address = `${place.street}, ${place.locality ?? '1000 Brussels'}`;
-  const pin = encodeURIComponent(`${place.pin}, ${address}, Belgium`);
+  const pin = encodeURIComponent(place.mapQuery ?? `${place.pin}, ${address}, Belgium`);
   const mapUrl = `https://www.google.com/maps/search/?api=1&query=${pin}`;
   const directions = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Het Zinneke, Rue des Chartreux 35, 1000 Brussels, Belgium')}&destination=${pin}&travelmode=walking`;
   const regionMap = 'https://www.google.com/maps/search/?api=1&query=Brussels-Capital+Region%2C+Belgium';
@@ -93,7 +93,7 @@ export default async function NearbyPage({ params }: Props) {
             <p>{t.address} · {address}</p>
             <ul className="flex flex-wrap gap-x-5 gap-y-2">
               <li><a className={external} href={directions}>{t.walk}</a></li>
-              <li><a className={external} href="https://www.stib-mivb.be/">{t.transit}</a></li>
+              <li><a className={external} href="https://www.stib-mivb.be/home">{t.transit}</a></li>
             </ul>
           </section>
           <GuideSection title={t.photo}>{photos}</GuideSection>

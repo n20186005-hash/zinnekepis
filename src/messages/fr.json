@@ -348,6 +348,7 @@
   },
   "footer": {
     "municipalitiesUrl": "https://be.brussels/fr/propos-de-la-region/structure-et-organisation/cpas-communes-et-pouvoirs-locaux/les-communes",
+    "travelUrl": "https://diplomatie.belgium.be/fr/venir-en-belgique",
     "tourismUrl": "https://www.visit.brussels/fr/visiteurs",
     "rights": "© 2026 Projet d'information indépendant sur Zinneke Pis · Tous droits réservés.",
     "privacy": "Politique de confidentialité",
@@ -355,7 +356,7 @@
     "cookies": "Paramètres des cookies",
     "officialResourcesTitle": "Sources officielles et de référence",
     "officialLinks": {
-      "belgium": "Belgique",
+      "belgium": "Venir en Belgique",
       "brussels": "Communes de Bruxelles",
       "brusselsRegion": "Région de Bruxelles-Capitale",
       "visitBrussels": "Visit Brussels",

@@ -3,6 +3,7 @@ import { ATTRACTION, MAPS_EMBED_URL } from '@/lib/site';
 
 export default function MapEmbed() {
   const t = useTranslations('mapSection');
+  const footer = useTranslations('footer');
 
   return (
     <section id="map" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
@@ -61,13 +62,13 @@ export default function MapEmbed() {
         >
           <span>{t('govtTourismText')}</span>
           <a
-            href={ATTRACTION.officialTourismUrl}
+            href={footer('tourismUrl')}
             target="_blank"
             rel="noopener noreferrer"
             className="font-medium underline underline-offset-4 ml-1"
             style={{ color: 'var(--accent)' }}
           >
-            Belgium / Brussels-Capital Region Official Tourism Portal (VisitBrussels.be)
+            {footer('officialLinks.visitBrussels')}
           </a>
           <span>.</span>
         </div>

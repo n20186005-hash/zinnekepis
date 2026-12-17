@@ -103,7 +103,7 @@ export const upperPlaces: Place[] = [
   {
     slug: 'magritte-museum', area: 'upper', access: 'venue',
     pin: 'Musée Magritte Museum', street: 'Place Royale 2',
-    source: 'https://fine-arts-museum.be/en/museums/musee-magritte-museum', manager: 'Musées royaux des Beaux-Arts de Belgique / Koninklijke Musea voor Schone Kunsten van België',
+    source: 'https://musee-magritte-museum.be/en', manager: 'Musées royaux des Beaux-Arts de Belgique / Koninklijke Musea voor Schone Kunsten van België',
     photo: {url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Magritte_Museum_Brussel_01.jpg/1280px-Magritte_Museum_Brussel_01.jpg', source: 'https://commons.wikimedia.org/wiki/File:Magritte_Museum_Brussel_01.jpg', credit: 'FrDr'},
     copy: {
       en: ['Magritte Museum', 'A museum dedicated to René Magritte on Place Royale in central Brussels.', 'The Royal Museums opened this dedicated museum in 2009. Its collections place Magritte within the history of Belgian Surrealism.', 'Look for the interplay between images and language in the exhibits. The collection includes work beyond his best-known painted motifs.', 'Use the Royal Museums’ visitor information for the entrance and ticket. This Place Royale museum is a different destination from Magritte’s former house in Jette.', 'Photograph the museum in the context of Place Royale. Check the signage inside before photographing individual works.'],
@@ -408,6 +408,7 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'museum-of-illusions-brussels', area: 'centre', access: 'venue',
+    mapQuery: 'Museum of Illusions Brussels, Rue du Fossé aux Loups 18, Bruxelles',
     pin: 'Museum of Illusions Brussels / Musée de l’Illusion', street: 'Rue du Fossé aux Loups 18',
     source: 'https://museumofillusions.be/en/contact/',
     manager: 'Museum of Illusions Brussels',
@@ -450,6 +451,7 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'leopold-park', area: 'upper', access: 'outdoors',
+    mapQuery: 'Parc Léopold, Bruxelles, Belgique',
     pin: 'Parc Léopold / Leopoldpark pedestrian gate, opposite Place Jean Rey', street: 'Rue Belliard',
     source: 'https://www.visit.brussels/en/visitors/venue-details.Leopold-Park.261881',
     manager: 'Ville de Bruxelles / Stad Brussel',
@@ -1051,6 +1053,7 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'van-buuren-museum-and-gardens', area: 'upper', access: 'venue',
+    mapQuery: 'Musée David et Alice van Buuren, Avenue Léo Errera 41, 1180 Uccle, Belgique',
     pin: 'Van Buuren Museum & Gardens, visitor entrance', street: 'Avenue Léo Errera 41',
     locality: '1180 Uccle',
     showInRelated: false,
@@ -1271,6 +1274,8 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'bois-de-la-cambre', area: 'upper', access: 'outdoors',
+    // The two former toll pavilions mark the Avenue Louise entrance to the woods.
+    mapQuery: '50.814444,4.372500',
     pin: 'Bois de la Cambre entrance, Pavillon Blanc', street: 'Avenue de Diane at Avenue Lloyd George',
     showInRelated: false,
     source: 'https://www.visit.brussels/en/visitors/venue-details.The-Bois-de-la-Cambre.230548',

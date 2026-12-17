@@ -31,7 +31,6 @@ export const ATTRACTION = {
   plusCode: 'R8XW+G7 Brussels, Belgium',
 
   mapsUrl: 'https://maps.app.goo.gl/JYWuyur9ydE1bJCF7',
-  officialTourismUrl: 'https://www.visit.brussels/',
   heritageUrl: 'https://collections.heritage.brussels/nl/objects/44975',
   officialVenueUrl:
     'https://www.visit.brussels/en/visitors/venue-details.Zinneke-Pis.50001051',

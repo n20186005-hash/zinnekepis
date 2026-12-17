@@ -13,6 +13,8 @@ export type Place = {
   area: Area;
   access: Access;
   pin: string;
+  /** Override ambiguous destination names for search, directions and the embedded map. */
+  mapQuery?: string;
   street: string;
   locality?: string;
   showInRelated?: boolean;

@@ -348,6 +348,7 @@
   },
   "footer": {
     "municipalitiesUrl": "https://be.brussels/nl/node/611",
+    "travelUrl": "https://diplomatie.belgium.be/nl/naar-belgie-komen",
     "tourismUrl": "https://www.visit.brussels/nl/bezoekers",
     "rights": "© 2026 Onafhankelijk bezoekersinformatieproject over Zinneke Pis · Alle rechten voorbehouden.",
     "privacy": "Privacybeleid",
@@ -355,7 +356,7 @@
     "cookies": "Cookie-instellingen",
     "officialResourcesTitle": "Officiële en referentiebronnen",
     "officialLinks": {
-      "belgium": "België",
+      "belgium": "Naar België komen",
       "brussels": "Brusselse gemeenten",
       "brusselsRegion": "Brussels Hoofstedelijk Gewest",
       "visitBrussels": "Visit Brussels",

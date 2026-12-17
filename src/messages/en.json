@@ -348,6 +348,7 @@
   },
   "footer": {
     "municipalitiesUrl": "https://be.brussels/en/about-region/structure-and-organisations/local-authorities-and-municipalities/municipalities",
+    "travelUrl": "https://diplomatie.belgium.be/en/travel-belgium",
     "tourismUrl": "https://www.visit.brussels/en/visitors",
     "rights": "© 2026 Independent visitor information project for Zinneke Pis · All rights reserved.",
     "privacy": "Privacy Policy",
@@ -355,7 +356,7 @@
     "cookies": "Cookie Settings",
     "officialResourcesTitle": "Official and reference sources",
     "officialLinks": {
-      "belgium": "Belgium",
+      "belgium": "Travel to Belgium",
       "brussels": "Brussels municipalities",
       "brusselsRegion": "Brussels-Capital Region",
       "visitBrussels": "Visit Brussels",

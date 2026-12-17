@@ -14,6 +14,7 @@ export const outerPlaces: Place[] = [
   },
   {
     slug: 'petit-sablon-garden', area: 'marolles', access: 'outdoors',
+    mapQuery: 'Square du Petit Sablon, Bruxelles, Belgique',
     pin: 'Square du Petit Sablon', street: 'Square du Petit Sablon',
     source: 'https://sites.heritage.brussels/fr/sites/157',
     photo: {url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Square_du_Petit_Sablon.JPG/1280px-Square_du_Petit_Sablon.JPG', source: 'https://commons.wikimedia.org/wiki/File:Square_du_Petit_Sablon.JPG', credit: 'Q. Keysers', version: '3.0'},
@@ -26,6 +27,7 @@ export const outerPlaces: Place[] = [
   },
   {
     slug: 'grand-sablon-antiques-market', area: 'marolles', access: 'outdoors',
+    mapQuery: 'Place du Grand Sablon, 1000 Bruxelles, Belgique',
     pin: 'Sablon Antiques Market', street: 'Place du Grand Sablon',
     source: 'https://www.visit.brussels/en/visitors/venue-details.Grand-Sablon-Market.270994', checked: '2026-12-17', manager: 'Ville de Bruxelles / Stad Brussel — Markets',
     copy: {
@@ -37,6 +39,7 @@ export const outerPlaces: Place[] = [
   },
   {
     slug: 'jeu-de-balle-flea-market', area: 'marolles', access: 'outdoors',
+    mapQuery: 'Place du Jeu de Balle, 1000 Bruxelles, Belgique',
     pin: 'Place du Jeu de Balle market', street: 'Place du Jeu de Balle',
     source: 'https://www.visit.brussels/en/visitors/venue-details.Flea-market-on-the-Jeu-de-Balle-Square.270993', checked: '2026-12-17', manager: 'Ville de Bruxelles / Stad Brussel — Markets',
     photo: {url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/114_-_Place_du_Jeu_de_Balle_-_Bruxelles.jpg/1280px-114_-_Place_du_Jeu_de_Balle_-_Bruxelles.jpg', source: 'https://commons.wikimedia.org/wiki/File:114_-_Place_du_Jeu_de_Balle_-_Bruxelles.jpg', credit: 'Patrick Despoix'},

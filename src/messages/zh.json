@@ -348,6 +348,7 @@
   },
   "footer": {
     "municipalitiesUrl": "https://be.brussels/en/about-region/structure-and-organisations/local-authorities-and-municipalities/municipalities",
+    "travelUrl": "https://diplomatie.belgium.be/en/travel-belgium",
     "tourismUrl": "https://www.visit.brussels/en/visitors",
     "rights": "© 2026 独立经营的 Zinneke Pis 旅游信息项目 · 保留所有权利。",
     "privacy": "隐私政策",
@@ -355,7 +356,7 @@
     "cookies": "Cookie 设置",
     "officialResourcesTitle": "官方与参考来源",
     "officialLinks": {
-      "belgium": "比利时",
+      "belgium": "赴比利时旅行信息",
       "brussels": "布鲁塞尔市镇名录",
       "brusselsRegion": "布鲁塞尔首都大区",
       "visitBrussels": "Visit Brussels",
