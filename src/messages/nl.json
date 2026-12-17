@@ -10,7 +10,7 @@
   "hero": {
     "title": "Zinneke Pis",
     "h1": "Zinneke Pis (Het Zinneke) in Brussel",
-    "subtitle": "De bronzen plassende hond van de Kartuizersstraat — exacte locatie, kaart en geschiedenis van het derde Pis-beeld van Brussel.",
+    "subtitle": "Kijk bij het paaltje aan de Kartuizersstraat 35, op zo’n tien minuten wandelen van de Grote Markt.",
     "imageAlt": "Het Zinneke (Zinneke Pis), het bronzen plassende hondenbeeld in de Kartuizersstraat in Brussel",
     "reviewsLabel": "beoordelingen",
     "type": "Toeristische attractie · Kunst in openbare ruimte",
@@ -18,7 +18,8 @@
   },
   "location": {
     "title": "Waar ligt Zinneke Pis?",
-    "answer": "Zinneke Pis staat op het voetpad voor nummer 35 in de Kartuizersstraat (Rue des Chartreux) in het centrum van Brussel, in de Kartuizerswijk. Het is een klein bronzen beeld tegen een paaltje, op ongeveer 10 minuten wandelen van de Grote Markt.",
+    "answer": "Het Zinneke en Zinneke Pis zijn twee namen voor dezelfde bronzen hond. Ga naar <mapLink>Kartuizersstraat 35</mapLink>, op de hoek met de Oude Graanmarkt. Kijk langs de rand van het voetpad. Daar tilt de hond zijn achterpoot op tegen een paaltje. Er komt geen water uit.",
+    "links": "<walk>Van de Grote Markt via de Beurs</walk> · <trio>De drie plassende beelden in Brussel</trio>",
     "addressLabel": "Adres",
     "addressValue": "Rue des Chartreux 35, 1000 Brussel, België",
     "plusCodeLabel": "Plus Code",
@@ -320,8 +321,8 @@
         "answer": "Het bronzen beeld werd in 1999 gemaakt door de Brusselse beeldhouwer Tom Frantzen, volgens Visit Brussels."
       },
       {
-        "question": "Hoe heet het plassende hondenbeeld in Brussel?",
-        "answer": "Het heet Het Zinneke en wordt ook Zinneke Pis genoemd. In Google Maps staat de vermelding op 'Het Zinneke', terwijl 'Zinneke Pis' de naam is waar de meeste bezoekers op zoeken."
+        "question": "Moet ik voor Het Zinneke en Zinneke Pis naar twee plekken?",
+        "answer": "Je hoeft maar één keer te stoppen voor de hond van Tom Frantzen. Staat er Rue des Chartreux op je kaart? Dat is de Franse naam van de Kartuizersstraat."
       },
       {
         "question": "Wat betekent Zinneke?",
@@ -329,15 +330,15 @@
       },
       {
         "question": "Hoe geraak ik vanaf de Grote Markt bij Zinneke Pis?",
-        "answer": "Verlaat de Grote Markt via de Boterstraat, loop verder noordwaarts en sla in in de Kartuizersstraat. Het beeld staat op het voetpad bij nummer 35, ongeveer 10 minuten ver. Metro De Brouckère ligt op ongeveer 8 minuten wandelen."
+        "answer": "Neem de Boterstraat naar de Beurs. Steek de Anspachlaan over richting de Sint-Gorikshallen en wandel verder naar de Kartuizersstraat. Volg die tot aan de Oude Graanmarkt. Reken op ongeveer tien minuten."
       },
       {
         "question": "Hoe lang blijf je best bij Zinneke Pis?",
         "answer": "De meeste bezoekers blijven vijf tot tien minuten. Er is geen wachtrij en geen binnenruimte, dus je combineert het beeld best met Manneken Pis, Jeanneke Pis en de Grote Markt tijdens één wandeling."
       },
       {
-        "question": "Liggen Manneken Pis en Jeanneke Pis in de buurt?",
-        "answer": "Ja. Manneken Pis ligt op ongeveer 8 minuten wandelen, Jeanneke Pis op ongeveer 12 minuten en de Grote Markt op ongeveer 10 minuten. Je ziet ze alle drie in één lus."
+        "question": "Waar vind ik de hond, het jongetje en het meisje in Brussel?",
+        "answer": "De hond staat op het voetpad in de Kartuizersstraat. Het jongetje Manneken Pis staat op de fontein op de hoek van de Stoofstraat en de Eikstraat. Het hurkende meisje Jeanneke Pis vind je in de Getrouwheidsgang."
       },
       {
         "question": "Mag je foto's nemen bij Zinneke Pis?",

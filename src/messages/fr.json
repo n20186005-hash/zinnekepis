@@ -10,7 +10,7 @@
   "hero": {
     "title": "Zinneke Pis",
     "h1": "Zinneke Pis (Het Zinneke) à Bruxelles",
-    "subtitle": "Le chien de bronze qui fait pipi, rue des Chartreux — adresse exacte, carte et histoire de la troisième statue Pis de Bruxelles.",
+    "subtitle": "Au 35 rue des Chartreux, baissez les yeux près de la borne, à dix minutes à pied de la Grand-Place.",
     "imageAlt": "Het Zinneke (Zinneke Pis), statue de bronze représentant un chien qui fait pipi, rue des Chartreux à Bruxelles",
     "reviewsLabel": "avis",
     "type": "Attraction touristique · Œuvre d'art gratuite",
@@ -18,7 +18,8 @@
   },
   "location": {
     "title": "Où se trouve Zinneke Pis ?",
-    "answer": "Zinneke Pis se dresse sur le trottoir, devant le numéro 35 de la rue des Chartreux, dans le centre de Bruxelles, au cœur du quartier des Chartreux. C'est une petite sculpture en bronze adossée à un potelet, à environ 10 minutes de marche de la Grand-Place.",
+    "answer": "Het Zinneke et Zinneke Pis désignent le même chien en bronze. Au <mapLink>35 rue des Chartreux</mapLink>, à l’angle de la rue du Vieux Marché aux Grains, regardez au bord du trottoir. Le chien lève la patte contre une borne. Aucun jet d’eau ne signale sa présence.",
+    "links": "<walk>De la Grand-Place à pied par la Bourse</walk> · <trio>Distinguer les trois statues de Bruxelles</trio>",
     "addressLabel": "Adresse",
     "addressValue": "Rue des Chartreux 35, 1000 Bruxelles, Belgique",
     "plusCodeLabel": "Plus Code",
@@ -320,8 +321,8 @@
         "answer": "Le bronze a été réalisé en 1999 par le sculpteur bruxellois Tom Frantzen, selon Visit Brussels."
       },
       {
-        "question": "Comment s'appelle la statue du chien qui fait pipi à Bruxelles ?",
-        "answer": "Elle s'appelle Het Zinneke et porte aussi le nom de Zinneke Pis. Sa fiche Google Maps utilise « Het Zinneke », alors que « Zinneke Pis » est le nom que recherchent la plupart des visiteurs."
+        "question": "Faut-il prévoir deux arrêts pour Het Zinneke et Zinneke Pis ?",
+        "answer": "Un seul suffit pour voir le chien de Tom Frantzen. Si votre plan indique Kartuizersstraat, vous êtes dans la bonne rue. C’est le nom néerlandais de la rue des Chartreux."
       },
       {
         "question": "Que signifie « Zinneke » ?",
@@ -329,15 +330,15 @@
       },
       {
         "question": "Comment rejoindre Zinneke Pis depuis la Grand-Place ?",
-        "answer": "Quittez la Grand-Place par la rue au Beurre, continuez vers le nord et tournez dans la rue des Chartreux. La statue est sur le trottoir au numéro 35, à environ 10 minutes. Le métro De Brouckère est à environ 8 minutes à pied."
+        "answer": "Prenez la rue au Beurre vers la Bourse. Traversez le boulevard Anspach en direction des Halles Saint-Géry, puis rejoignez la rue des Chartreux. Suivez-la jusqu’à la rue du Vieux Marché aux Grains. Comptez environ dix minutes."
       },
       {
         "question": "Combien de temps prévoir sur place ?",
         "answer": "La plupart des visiteurs restent cinq à dix minutes. Il n'y a ni file d'attente ni espace intérieur : combinez la statue avec le Manneken Pis, la Jeanneke Pis et la Grand-Place en une seule promenade."
       },
       {
-        "question": "Le Manneken Pis et la Jeanneke Pis sont-ils à proximité ?",
-        "answer": "Oui. Le Manneken Pis est à environ 8 minutes de marche, la Jeanneke Pis à environ 12 minutes et la Grand-Place à environ 10 minutes. On peut donc voir les trois dans une même boucle."
+        "question": "Où trouver le chien, le garçon et la fille à Bruxelles ?",
+        "answer": "Le chien est au ras du trottoir rue des Chartreux. La fontaine du Manneken Pis, le petit garçon, se trouve à l’angle des rues de l’Étuve et du Chêne. La petite fille accroupie, Jeanneke Pis, est dans l’impasse de la Fidélité."
       },
       {
         "question": "Peut-on prendre des photos de Zinneke Pis ?",

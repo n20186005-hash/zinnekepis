@@ -10,7 +10,7 @@
   "hero": {
     "title": "Zinneke Pis",
     "h1": "Zinneke Pis (Het Zinneke) in Brussels",
-    "subtitle": "The bronze peeing dog of Rue des Chartreux — exact location, map and history of Brussels' third Pis statue.",
+    "subtitle": "Look down by the bollard at 35 Rue des Chartreux, about a 10-minute walk from Grand Place.",
     "imageAlt": "Het Zinneke (Zinneke Pis), the bronze peeing dog statue on Rue des Chartreux in Brussels",
     "reviewsLabel": "reviews",
     "type": "Tourist attraction · Free public art",
@@ -18,7 +18,8 @@
   },
   "location": {
     "title": "Where Is Zinneke Pis?",
-    "answer": "Zinneke Pis stands on the pavement outside number 35 on Rue des Chartreux in central Brussels, in the Chartreux (Kartuizers) district. It is a small bronze sculpture set against a bollard, and it takes about 10 minutes to walk there from Grand Place.",
+    "answer": "Het Zinneke and Zinneke Pis are the same bronze dog. At <mapLink>35 Rue des Chartreux</mapLink>, stop where the street meets Rue du Vieux Marché aux Grains. Look along the edge of the pavement for a dog lifting one hind leg against a bollard. There’s no jet of water to catch your eye.",
+    "links": "<walk>Walk from Grand Place via the Bourse</walk> · <trio>Compare the three Pis statues</trio>",
     "addressLabel": "Address",
     "addressValue": "Rue des Chartreux 35, 1000 Brussels, Belgium",
     "plusCodeLabel": "Plus Code",
@@ -320,8 +321,8 @@
         "answer": "The bronze was created in 1999 by Brussels sculptor Tom Frantzen, according to Visit Brussels."
       },
       {
-        "question": "What is the peeing dog statue in Brussels called?",
-        "answer": "It is called Het Zinneke and is also known as Zinneke Pis. Its Google Maps listing uses 'Het Zinneke', while 'Zinneke Pis' is the name most visitors search for."
+        "question": "Are Het Zinneke and Zinneke Pis two different stops?",
+        "answer": "Both names refer to Tom Frantzen’s dog. If your map shows Zinneke Pis and your guide says Het Zinneke, check the street name. Rue des Chartreux and Kartuizersstraat are the French and Dutch names for the same street."
       },
       {
         "question": "What does “Zinneke” mean?",
@@ -329,15 +330,15 @@
       },
       {
         "question": "How do I get to Zinneke Pis from Grand Place?",
-        "answer": "Leave Grand Place via Rue au Beurre, continue north and turn into Rue des Chartreux. The statue is on the pavement at number 35, roughly 10 minutes away. Metro De Brouckère is about 8 minutes' walk from it."
+        "answer": "Take Rue au Beurre towards the Bourse. Cross Boulevard Anspach towards the Halles Saint-Géry, then head for Rue des Chartreux. Follow it to the corner with Rue du Vieux Marché aux Grains. Allow about 10 minutes on foot."
       },
       {
         "question": "How long should I spend at Zinneke Pis?",
         "answer": "Most visitors spend five to ten minutes. There is no queue and no interior to visit, so it is best combined with Manneken Pis, Jeanneke Pis and Grand Place on one walk."
       },
       {
-        "question": "Are Manneken Pis and Jeanneke Pis nearby?",
-        "answer": "Yes. Manneken Pis is about a 8-minute walk away, Jeanneke Pis about 12 minutes, and Grand Place about 10 minutes. All three can be seen on one loop."
+        "question": "How can I tell the three Brussels Pis statues apart?",
+        "answer": "The dog stands at pavement level on Rue des Chartreux. For the boy at the fountain, head to Manneken Pis at Rue de l’Étuve and Rue du Chêne. For the squatting girl, look for Jeanneke Pis in Impasse de la Fidélité."
       },
       {
         "question": "Can I take photos at Zinneke Pis?",

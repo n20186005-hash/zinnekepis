@@ -10,7 +10,7 @@
   "hero": {
     "title": "Zinneke Pis",
     "h1": "Zinneke Pis（Het Zinneke）布鲁塞尔",
-    "subtitle": "夏特勒街的青铜「尿尿狗」——布鲁塞尔第三座 Pis 雕像的确切位置、地图与历史。",
+    "subtitle": "从大广场步行约 10 分钟，到 Rue des Chartreux 35 号，低头看路桩旁的青铜小狗。",
     "imageAlt": "位于比利时布鲁塞尔夏特勒街的 Zinneke Pis（Het Zinneke）青铜尿尿狗雕像",
     "reviewsLabel": "条评价",
     "type": "旅游景点 · 免费公共艺术",
@@ -18,7 +18,8 @@
   },
   "location": {
     "title": "Zinneke Pis 在哪里？",
-    "answer": "Zinneke Pis 位于比利时布鲁塞尔市中心夏特勒街（Rue des Chartreux）35 号人行道上，属于夏特勒区（Kartuizers）。它是靠着路灯柱安置的小型青铜雕塑，从大广场步行前往大约需要 10 分钟。",
+    "answer": "Het Zinneke 和 Zinneke Pis 指的是同一只青铜狗。走到 <mapLink>Rue des Chartreux 35 号</mapLink>，在与 Rue du Vieux Marché aux Grains 交会的街角，沿人行道边缘找一根路桩。小狗正朝着路桩抬起一条后腿，雕像不会喷水。",
+    "links": "<walk>从大广场经交易所步行到尿尿狗</walk> · <trio>查看三座雕像各在哪里</trio>",
     "addressLabel": "地址",
     "addressValue": "Rue des Chartreux 35, 1000 Bruxelles, Belgium",
     "plusCodeLabel": "Plus Code",
@@ -320,8 +321,8 @@
         "answer": "根据布鲁塞尔旅游局（Visit Brussels）的资料，这座青铜雕像由布鲁塞尔雕塑家汤姆·弗兰岑于 1999 年创作。"
       },
       {
-        "question": "布鲁塞尔的尿尿狗雕像叫什么名字？",
-        "answer": "它名为 Het Zinneke，也叫 Zinneke Pis。Google 地图上的名称是「Het Zinneke」，而「Zinneke Pis」是大多数游客搜索时使用的名称。"
+        "question": "地图上的 Zinneke Pis 和攻略里的 Het Zinneke 要分两站去吗？",
+        "answer": "只需去一处。两个名字都指汤姆·弗兰岑（Tom Frantzen）创作的铜狗。路牌上的 Kartuizersstraat 是 Rue des Chartreux 的荷兰语街名，按任一街名找到 35 号即可。"
       },
       {
         "question": "「Zinneke」是什么意思？",
@@ -329,15 +330,15 @@
       },
       {
         "question": "从大广场怎么走到 Zinneke Pis？",
-        "answer": "从大广场经 Boterstraat 离开，继续向北走到夏特勒街，雕像就在 35 号的人行道上，全程约 10 分钟。地铁 De Brouckère 站距雕像约 8 分钟步行路程。"
+        "answer": "从大广场沿 Rue au Beurre 走到交易所（Bourse），穿过 Boulevard Anspach，朝圣热里市场大厅（Halles Saint-Géry）方向走，再转往 Rue des Chartreux，沿街走到 Rue du Vieux Marché aux Grains 路口。全程约 10 分钟。"
       },
       {
         "question": "参观 Zinneke Pis 需要安排多久？",
         "answer": "大多数游客停留五到十分钟。现场无需排队，也没有室内空间，因此最好与小尿童、女性小尿童和大广场安排在一次散步路线上。"
       },
       {
-        "question": "小尿童与女性小尿童离得近吗？",
-        "answer": "近。小尿童步行约 8 分钟，女性小尿童约 12 分钟，大广场约 10 分钟，三座雕像可以用一条环线走完。"
+        "question": "尿尿狗、尿尿小童和尿尿女孩分别在哪里？",
+        "answer": "尿尿狗就在 Rue des Chartreux 的人行道上。想看男孩喷泉（Manneken Pis），去 Rue de l’Étuve 和 Rue du Chêne 的交叉口。蹲着的尿尿女孩（Jeanneke Pis）则藏在 Impasse de la Fidélité 小巷里。"
       },
       {
         "question": "可以在 Zinneke Pis 拍照吗？",

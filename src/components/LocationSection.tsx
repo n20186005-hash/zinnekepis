@@ -1,8 +1,13 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { ATTRACTION } from '@/lib/site';
 
 export default function LocationSection() {
   const t = useTranslations('location');
+
+  const locale = useLocale();
+  const linkTo = (slug: string) => (text: React.ReactNode) => (
+    <a className="underline underline-offset-4" href={`/${locale}/${slug}`}>{text}</a>
+  );
 
   const facts = [
     { label: t('addressLabel'), value: t('addressValue') },
@@ -29,7 +34,13 @@ export default function LocationSection() {
           className="text-lg leading-relaxed mb-8"
           style={{ color: 'var(--text-secondary)' }}
         >
-          {t('answer')}
+          {t.rich('answer', { mapLink: linkTo('location-and-map') })}
+        </p>
+        <p className="mb-8 leading-relaxed" style={{ color: 'var(--text-primary)' }}>
+          {t.rich('links', {
+            walk: linkTo('grand-place-to-zinneke-pis'),
+            trio: linkTo('brussels-pis-statues'),
+          })}
         </p>
 
         <div

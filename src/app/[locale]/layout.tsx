@@ -9,45 +9,45 @@ const HOME_PATH = '/';
 
 const LOCALE_META = {
   nl: {
-    pageTitle: 'Zinneke Pis Brussel (Het Zinneke): Locatie, Geschiedenis & Kaart',
+    pageTitle: 'Zinneke Pis (Het Zinneke) – Waar staat de hond in Brussel?',
     pageDescription:
-      'Vind Zinneke Pis (Het Zinneke) op Rue des Chartreux 35 in Brussel. Exacte locatie, geschiedenis, foto\'s en hoe je de beroemde plassende hond bezoekt. Gratis, 24/7 open.',
-    ogTitle: 'Zinneke Pis (Het Zinneke) in Brussel',
+      'Zoek de bronzen hond bij het paaltje aan de Kartuizersstraat 35 in Brussel. Bekijk de kaart en de wandeling vanaf de Grote Markt via de Beurs.',
+    ogTitle: 'Zinneke Pis (Het Zinneke) – Waar staat de hond in Brussel?',
     ogDescription:
-      'Locatie, adres en kaart van de bronzen plassende hond in de Kartuizerswijk, op 10 minuten wandelen van de Grote Markt.',
+      'Zoek de bronzen hond bij het paaltje aan de Kartuizersstraat 35 in Brussel. Bekijk de kaart en de wandeling vanaf de Grote Markt via de Beurs.',
     ogImageAlt: 'Het Zinneke, beter bekend als Zinneke Pis, in Brussel',
     htmlLang: 'nl-BE',
     ogLocale: 'nl_BE',
   },
   en: {
-    pageTitle: 'Zinneke Pis Brussels (Het Zinneke): Location, History & Map',
+    pageTitle: 'Zinneke Pis (Het Zinneke) – Where to Find Brussels’ Peeing Dog',
     pageDescription:
-      'Find Zinneke Pis (Het Zinneke) at Rue des Chartreux 35 in Brussels. See its exact location, history, photos and how to visit the famous peeing dog statue.',
-    ogTitle: 'Zinneke Pis (Het Zinneke) in Brussels',
+      'Look for the bronze dog beside a bollard at 35 Rue des Chartreux, about a 10-minute walk from Grand Place via the Bourse. See the map and all three Pis statues.',
+    ogTitle: 'Zinneke Pis (Het Zinneke) – Where to Find Brussels’ Peeing Dog',
     ogDescription:
-      'Exact location, address and map of the bronze peeing dog statue in the Chartreux district, a 10-minute walk from Grand Place.',
+      'Look for the bronze dog beside a bollard at 35 Rue des Chartreux, about a 10-minute walk from Grand Place via the Bourse. See the map and all three Pis statues.',
     ogImageAlt: 'Het Zinneke, better known as Zinneke Pis, in Brussels',
     htmlLang: 'en',
     ogLocale: 'en_US',
   },
   fr: {
-    pageTitle: 'Zinneke Pis à Bruxelles (Het Zinneke) : Adresse, Histoire & Carte',
+    pageTitle: 'Zinneke Pis (Het Zinneke) à Bruxelles – Où voir le chien ?',
     pageDescription:
-      'Trouvez Zinneke Pis (Het Zinneke) au 35 rue des Chartreux à Bruxelles. Adresse exacte, histoire, photos et conseils pour visiter la célèbre statue du chien qui fait pipi.',
-    ogTitle: 'Zinneke Pis (Het Zinneke) à Bruxelles',
+      'Au 35 rue des Chartreux, cherchez le chien en bronze près d’une borne. Comptez dix minutes à pied depuis la Grand-Place par la Bourse. Plan et itinéraire.',
+    ogTitle: 'Zinneke Pis (Het Zinneke) à Bruxelles – Où voir le chien ?',
     ogDescription:
-      'Adresse, localisation et carte de la statue en bronze du chien qui fait pipi, dans le quartier des Chartreux, à 10 minutes à pied de la Grand-Place.',
+      'Au 35 rue des Chartreux, cherchez le chien en bronze près d’une borne. Comptez dix minutes à pied depuis la Grand-Place par la Bourse. Plan et itinéraire.',
     ogImageAlt: 'Het Zinneke, plus connu sous le nom de Zinneke Pis, à Bruxelles',
     htmlLang: 'fr-BE',
     ogLocale: 'fr_BE',
   },
   zh: {
-    pageTitle: 'Zinneke Pis 布鲁塞尔（Het Zinneke）：位置、历史与地图',
+    pageTitle: '布鲁塞尔尿尿狗 Zinneke Pis（Het Zinneke）在哪里？地图与步行路线',
     pageDescription:
-      '找到位于布鲁塞尔 Rue des Chartreux 35 的 Zinneke Pis（Het Zinneke）。查看这座著名「尿尿狗」雕像的确切位置、历史、照片与参观方式。免费、24 小时开放。',
-    ogTitle: 'Zinneke Pis（Het Zinneke）布鲁塞尔',
+      '从布鲁塞尔大广场经交易所步行约 10 分钟，到 Rue des Chartreux 35 号路口找路桩旁的青铜尿尿狗。查看地图，分清尿尿小童、尿尿女孩和尿尿狗的位置。',
+    ogTitle: '布鲁塞尔尿尿狗 Zinneke Pis（Het Zinneke）在哪里？地图与步行路线',
     ogDescription:
-      '青铜尿尿狗雕像的确切位置、地址与地图，位于夏特勒区，距大广场步行约 10 分钟。',
+      '从布鲁塞尔大广场经交易所步行约 10 分钟，到 Rue des Chartreux 35 号路口找路桩旁的青铜尿尿狗。查看地图，分清尿尿小童、尿尿女孩和尿尿狗的位置。',
     ogImageAlt: '布鲁塞尔 Zinneke Pis，又称 Het Zinneke',
     htmlLang: 'zh-Hans',
     ogLocale: 'zh_CN',
