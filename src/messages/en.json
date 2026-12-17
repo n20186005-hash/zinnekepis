@@ -347,6 +347,7 @@
     ]
   },
   "footer": {
+    "tourismUrl": "https://www.visit.brussels/en/visitors",
     "rights": "© 2026 Independent visitor information project for Zinneke Pis · All rights reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
@@ -439,11 +440,11 @@
     "attractions": [
       {
         "name": "Manneken Pis — the little boy (1619)",
-        "url": "/brussels-pis-statues"
+        "url": "/manneken-pis"
       },
       {
         "name": "Jeanneke Pis — the little girl (1987)",
-        "url": "/brussels-pis-statues"
+        "url": "/jeanneke-pis"
       },
       {
         "name": "Walking route: Zinneke Pis to Manneken Pis",
@@ -457,7 +458,7 @@
     "tours": [
       {
         "name": "Visit Brussels — official tourism portal",
-        "url": "https://visitbrussels.be/"
+        "url": "https://www.visit.brussels/en/visitors"
       },
       {
         "name": "Visit Brussels listing for Het Zinneke",

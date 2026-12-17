@@ -5,6 +5,7 @@ export default function Footer() {
   const t = useTranslations('footer');
   const tt = useTranslations('topics');
   const locale = useLocale();
+  const regionLang = locale === 'fr' || locale === 'nl' ? locale : 'en';
   const prefix = `/${locale}`;
 
   return (
@@ -28,10 +29,10 @@ export default function Footer() {
               <a href="https://www.brussels.be/" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
                 {t('officialLinks.brussels')}
               </a>
-              <a href="https://www.parlament.brussels/" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
+              <a href={`https://be.brussels/${regionLang}`} target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
                 {t('officialLinks.brusselsRegion')}
               </a>
-              <a href="https://visitbrussels.be/" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
+              <a href={t('tourismUrl')} target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
                 {t('officialLinks.visitBrussels')}
               </a>
               <a href="https://diplomatie.belgium.be/" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>

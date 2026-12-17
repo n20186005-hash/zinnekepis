@@ -347,6 +347,7 @@
     ]
   },
   "footer": {
+    "tourismUrl": "https://www.visit.brussels/en/visitors",
     "rights": "© 2026 独立经营的 Zinneke Pis 旅游信息项目 · 保留所有权利。",
     "privacy": "隐私政策",
     "terms": "服务条款",
@@ -439,11 +440,11 @@
     "attractions": [
       {
         "name": "小尿童 Manneken Pis（1619）",
-        "url": "/brussels-pis-statues"
+        "url": "/manneken-pis"
       },
       {
         "name": "女性小尿童 Jeanneke Pis（1987）",
-        "url": "/brussels-pis-statues"
+        "url": "/jeanneke-pis"
       },
       {
         "name": "步行路线：Zinneke Pis 到小尿童",
@@ -457,7 +458,7 @@
     "tours": [
       {
         "name": "Visit Brussels——官方旅游局入口",
-        "url": "https://visitbrussels.be/"
+        "url": "https://www.visit.brussels/en/visitors"
       },
       {
         "name": "Visit Brussels 上 Het Zinneke 的介绍页",

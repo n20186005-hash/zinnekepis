@@ -66,18 +66,14 @@ export default async function NearbyPage({ params }: Props) {
         <section className="px-4 pb-12 pt-24 text-white" style={{background: 'var(--color-nature-800)'}}>
           <div className="mx-auto max-w-5xl">
             <nav className="mb-6 text-sm"><Link className="underline" href={`/${locale}#nearby`}>{t.back}</Link> · {t.areas[place.area]}</nav>
-            <div className={place.photo === null ? "max-w-3xl" : "grid items-center gap-8 md:grid-cols-2"}>
+            <div className={!place.photo ? "max-w-3xl" : "grid items-center gap-8 md:grid-cols-2"}>
               <div>
                 <h1 className="text-4xl font-bold leading-tight sm:text-5xl">{name}</h1>
                 <p className="mt-4 max-w-xl text-lg leading-relaxed">{introduction}</p>
                 <a className="mt-5 inline-block rounded-md bg-white px-4 py-2 text-sm font-semibold text-nature-900" href={mapUrl}>{t.map}</a>
               </div>
-              {place.photo ? (
-                <NearbyPhoto key={place.photo.url} photo={place.photo} name={name} pending={t.placeholder} thumbnail={t.thumbnail} />
-              ) : place.photo === null ? null : (
-                <div className="grid min-h-32 place-items-center rounded-lg border border-dashed border-white/40 p-6 text-sm">
-                  {t.placeholder}
-                </div>
+              {place.photo && (
+                <NearbyPhoto key={place.photo.url} photo={place.photo} name={name} fallback={t.photoSource} thumbnail={t.thumbnail} />
               )}
             </div>
           </div>
