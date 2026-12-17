@@ -14,7 +14,13 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'kbr-museum', area: 'upper', access: 'venue',
-    pin: 'KBR museum', street: 'Mont des Arts',
+    arrival: {
+      en: 'Follow the KBR signs to the public entrance at number 28 on Mont des Arts. Boulevard de l’Empereur is the postal address.',
+      fr: 'Suivez les panneaux KBR jusqu’à l’entrée du public au 28 Mont des Arts. Le boulevard de l’Empereur est l’adresse postale.',
+      nl: 'Volg de KBR-borden naar de publieksingang op Kunstberg 28. Keizerslaan is het postadres.',
+      zh: '沿 KBR 标志走到 Mont des Arts 28 号公众入口。Boulevard de l’Empereur 是邮寄地址。',
+    },
+    pin: 'KBR museum', street: 'Mont des Arts 28',
     source: 'https://www.kbr.be/en/plan-your-visit/', manager: 'KBR — Bibliothèque royale de Belgique / Koninklijke Bibliotheek van België',
     copy: {
       en: ['KBR museum', 'See the manuscript heritage of the Dukes of Burgundy at Belgium’s Royal Library.', 'The Dukes of Burgundy assembled a manuscript library in the fifteenth century. The museum presents that collection in the context of the books’ production and use.', 'Look closely at illumination and lettering. Displays rotate, so a specific volume should be checked against the current programme.', 'Use KBR’s museum visitor information rather than the reading-room procedure. From the lower town, the garden of Mont des Arts is a useful landmark for the approach.', 'Photograph the library in context from the garden. Check the museum rules for pictures of manuscripts.'],
@@ -25,6 +31,12 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'bozar', area: 'upper', access: 'venue',
+    arrival: {
+      en: 'For the main entrance, look for 23 Rue Ravenstein at the corner with Rue Baron Horta. Follow the entrance printed on your ticket if it differs.',
+      fr: 'Pour l’entrée principale, repérez le 23 rue Ravenstein, à l’angle de la rue Baron Horta. Si votre billet indique une autre entrée, suivez cette indication.',
+      nl: 'De hoofdingang ligt aan Ravensteinstraat 23, op de hoek met de Baron Hortastraat. Volg de ingang op je ticket als die afwijkt.',
+      zh: '主入口在 Rue Ravenstein 23 号，靠近 Rue Baron Horta 街角。若票面另列入口，请按票面指引走。',
+    },
     pin: 'Bozar Centre for Fine Arts', street: 'Rue Ravenstein 23',
     source: 'https://www.bozar.be/en/history', manager: 'Bozar — Palais des Beaux-Arts / Paleis voor Schone Kunsten',
     copy: {
@@ -47,6 +59,12 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'coudenberg-palace', area: 'upper', access: 'venue',
+    arrival: {
+      en: 'Use the shared BELvue entrance at number 7 and follow the Coudenberg signs inside.',
+      fr: 'Entrez au 7 par la porte commune avec le BELvue puis suivez les panneaux Coudenberg à l’intérieur.',
+      nl: 'Neem op nummer 7 de gedeelde ingang met BELvue en volg binnen de borden naar de Coudenberg.',
+      zh: '从 7 号与 BELvue 博物馆共用的大门进去，再跟随 Coudenberg 标志走。',
+    },
     pin: 'Coudenberg Palace', street: 'Place des Palais 7',
     source: 'https://coudenberg.brussels/en/visit/practical-info', manager: 'Coudenberg Palace',
     copy: {
@@ -69,6 +87,12 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'royal-palace-brussels', area: 'upper', access: 'mixed',
+    arrival: {
+      en: 'For the view from the park, stop on Place des Palais. Maps may display 16 Rue Brederode. For an interior tour, follow the entrance on your reservation.',
+      fr: 'Pour voir la façade depuis le parc, arrêtez-vous place des Palais même si la carte affiche le 16 rue Brederode. Pour une visite intérieure, suivez les indications de votre réservation.',
+      nl: 'Stop voor het uitzicht vanaf het park op het Paleizenplein, ook als de kaart Brederodestraat 16 toont. Volg voor een bezoek binnen de aanwijzingen op je reservatie.',
+      zh: '从公园看王宫正面，走到 Place des Palais 即可。地图可能显示 Rue Brederode 16 号。入内参观请按预约单上的入口走。',
+    },
     pin: 'Royal Palace of Brussels', street: 'Place des Palais',
     source: 'https://www.monarchie.be/en/heritage/royal-palace-of-brussels', manager: 'Belgian Federal State / Belgian Royal Household',
     copy: {
@@ -102,6 +126,21 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'magritte-museum', area: 'upper', access: 'venue',
+    ticketDesk: {
+      address: 'Rue de la Régence 3, 1000 Bruxelles, Belgique',
+      label: {
+        en: 'Walk to the ticket desk from Het Zinneke',
+        fr: 'À pied vers la billetterie depuis Het Zinneke',
+        nl: 'Vanaf Het Zinneke naar de kassa lopen',
+        zh: '从撒尿小狗步行至售票处',
+      },
+    },
+    arrival: {
+      en: 'Booked online? From Rue du Musée continue to Place Royale 2. To buy a ticket on arrival, go first to the main ticket desk at Rue de la Régence 3.',
+      fr: 'Billet réservé en ligne ? Depuis la rue du Musée, rejoignez le 2 place Royale. Pour acheter un billet sur place, allez d’abord à la billetterie principale au 3 rue de la Régence.',
+      nl: 'Online geboekt? Ga vanaf de Museumstraat door naar Koningsplein 2. Koop je ter plaatse een kaartje, ga dan eerst naar de hoofdkassa aan Regentschapsstraat 3.',
+      zh: '已在线订票的游客从 Rue du Musée 继续走到 Place Royale 2 号。现场购票请先去 Rue de la Régence 3 号的总售票处。',
+    },
     pin: 'Musée Magritte Museum', street: 'Place Royale 2',
     source: 'https://musee-magritte-museum.be/en', manager: 'Musées royaux des Beaux-Arts de Belgique / Koninklijke Musea voor Schone Kunsten van België',
     photo: {url: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Magritte_Museum_Brussel_01.jpg/1280px-Magritte_Museum_Brussel_01.jpg', source: 'https://commons.wikimedia.org/wiki/File:Magritte_Museum_Brussel_01.jpg', credit: 'FrDr'},
@@ -198,6 +237,12 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'egmont-park', area: 'upper', access: 'outdoors',
+    arrival: {
+      en: 'For this approach, turn off Rue aux Laines at the passage stairs even if Maps labels the park Boulevard de Waterloo.',
+      fr: 'Pour ce trajet, quittez la rue aux Laines par l’escalier du passage, même si la carte affiche boulevard de Waterloo.',
+      nl: 'Neem op deze route de trap van de doorgang aan de Wolstraat, ook als de kaart Waterloolaan toont.',
+      zh: '这条路线从 Rue aux Laines 拐进通道走台阶，即使地图标出 Boulevard de Waterloo，也无需绕过去。',
+    },
     pin: 'Parc d’Egmont / Egmontpark, Passage Marguerite Yourcenar', street: 'Rue aux Laines',
     source: 'https://www.visit.brussels/en/visitors/venue-details.Egmont-Park.260185',
     manager: 'Ville de Bruxelles / Stad Brussel',
@@ -324,6 +369,13 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'hotel-van-eetvelde', area: 'upper', access: 'venue',
+    mapQuery: 'Avenue Palmerston 2, 1000 Bruxelles, Belgique',
+    arrival: {
+      en: 'From Square Marie-Louise, stop at the LAB·AN door at number 2 before reaching number 4.',
+      fr: 'Depuis le square Marie-Louise, arrêtez-vous à la porte du LAB·AN au 2, avant le 4.',
+      nl: 'Vanaf de Maria-Louizasquare kom je eerst bij de deur van LAB·AN op nummer 2. Stop daar voor je bij nummer 4 komt.',
+      zh: '从 Square Marie-Louise 转入 Avenue Palmerston，看到 2 号 LAB·AN 就停下，无需再走到 4 号。',
+    },
     pin: 'Hôtel van Eetvelde / LAB·AN', street: 'Avenue Palmerston 2',
     source: 'https://www.lab-an.be/en/',
     manager: 'Patrimoine & Culture ASBL',
@@ -366,6 +418,14 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'saint-james-coudenberg-church', area: 'upper', access: 'worship',
+    mapQuery: 'Place Royale 6A, 1000 Bruxelles, Belgique',
+    walkQuery: 'Place Royale, 1000 Bruxelles, Belgique',
+    arrival: {
+      en: 'From Rue Montagne de la Cour, cross Place Royale at the marked crossings to the church steps beneath the columns. Stay on the square and skip Impasse du Borgendael.',
+      fr: 'Depuis la rue Montagne de la Cour, traversez la place Royale aux passages piétons vers les marches sous les colonnes de l’église. Restez sur la place sans entrer dans l’impasse du Borgendael.',
+      nl: 'Steek vanaf de Hofbergstraat het Koningsplein over via de zebrapaden naar de kerktrappen onder de zuilen. Blijf op het plein en sla de Borgendaalgang over.',
+      zh: '从 Rue Montagne de la Cour 到皇家广场后，沿人行横道走到教堂柱廊下的台阶，留在广场一侧，不用进入 Impasse du Borgendael。',
+    },
     pin: 'Église Saint-Jacques-sur-Coudenberg', street: 'Place Royale 6a',
     source: 'https://paroisse-militaire-saint-jacques-sur-coudenberg.be/fr/accueil/',
     manager: 'Paroisse royale Saint-Jacques-sur-Coudenberg',
@@ -536,6 +596,13 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'erasmus-house', area: 'west', access: 'venue',
+    walkQuery: 'Rue de Formanoir, 1070 Anderlecht, Belgique',
+    arrival: {
+      en: 'From Place de la Vaillance follow Rue de Formanoir to the museum door at number 31. The walking route marks the street, so keep an eye on the numbers.',
+      fr: 'Depuis la place de la Vaillance, suivez la rue de Formanoir jusqu’à la porte du musée au 31. Le guidage indique la rue, vérifiez les numéros.',
+      nl: 'Volg vanaf het Dapperheidsplein de De Formanoirstraat tot de museumdeur op nummer 31. De route wijst de straat aan, dus let op de huisnummers.',
+      zh: '从 Place de la Vaillance 转入 Rue de Formanoir。步行导航定位到这条街，请沿街找 31 号博物馆入口。',
+    },
     pin: 'Erasmus House / Maison d’Érasme / Erasmushuis', street: 'Rue de Formanoir 31',
     locality: '1070 Anderlecht',
     source: 'https://www.erasmushouse.museum/en/practical-information/',
@@ -1143,6 +1210,12 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'brussels-tram-museum', area: 'upper', access: 'venue',
+    arrival: {
+      en: 'Maps may shorten 364B to 364. Look for the museum sign at the Rue du Leybeek corner.',
+      fr: 'La carte peut afficher 364 sans le B. Cherchez le panneau du musée à l’angle de la rue du Leybeek.',
+      nl: 'De kaart toont soms 364 zonder B. Zoek het museumbord op de hoek met de Leybeekstraat.',
+      zh: '地图可能把 364B 简写成 364。到 Rue du Leybeek 街角找博物馆标志。',
+    },
     pin: 'Brussels Tram Museum visitor entrance, corner of Rue du Leybeek', street: 'Avenue de Tervuren 364B',
     locality: '1150 Woluwe-Saint-Pierre',
     showInRelated: false,

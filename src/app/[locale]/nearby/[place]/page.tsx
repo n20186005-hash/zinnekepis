@@ -55,7 +55,8 @@ export default async function NearbyPage({ params }: Props) {
   const address = `${place.street}, ${place.locality ?? '1000 Brussels'}`;
   const pin = encodeURIComponent(place.mapQuery ?? `${place.pin}, ${address}, Belgium`);
   const mapUrl = `https://www.google.com/maps/search/?api=1&query=${pin}`;
-  const directions = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Het Zinneke, Rue des Chartreux 35, 1000 Brussels, Belgium')}&destination=${pin}&travelmode=walking`;
+  const walkTo = (destination: string) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Het Zinneke, Rue des Chartreux 35, 1000 Brussels, Belgium')}&destination=${destination}&travelmode=walking`;
+  const directions = walkTo(place.walkQuery ? encodeURIComponent(place.walkQuery) : pin);
   const regionMap = 'https://www.google.com/maps/search/?api=1&query=Brussels-Capital+Region%2C+Belgium';
   const external = 'font-medium underline underline-offset-4';
 
@@ -91,8 +92,12 @@ export default async function NearbyPage({ params }: Props) {
           <section className="space-y-3">
             <h2 className="text-2xl font-semibold">{t.route}</h2>
             <p>{t.address} · {address}</p>
+            {place.arrival && <p>{place.arrival[locale]}</p>}
             <ul className="flex flex-wrap gap-x-5 gap-y-2">
               <li><a className={external} href={directions}>{t.walk}</a></li>
+              {place.ticketDesk && (
+                <li><a className={external} href={walkTo(encodeURIComponent(place.ticketDesk.address))}>{place.ticketDesk.label[locale]}</a></li>
+              )}
               <li><a className={external} href="https://www.stib-mivb.be/home">{t.transit}</a></li>
             </ul>
           </section>

@@ -93,6 +93,12 @@ export const northernCentrePlaces: Place[] = [
   },
   {
     slug: 'beguinage-church', area: 'west', access: 'worship',
+    arrival: {
+      en: 'On Place du Béguinage, face the church façade. Ignore the number 2062 if it appears on the map.',
+      fr: 'Place du Béguinage, repérez la façade de l’église. Ignorez le numéro 2062 si la carte l’affiche.',
+      nl: 'Zoek op het Begijnhof de voorgevel van de kerk. Negeer het nummer 2062 als de kaart dat toont.',
+      zh: '到了 Place du Béguinage 广场，认准教堂正立面即可，无需寻找地图上可能显示的 2062 号。',
+    },
     pin: 'Église Saint-Jean-Baptiste au Béguinage', street: 'Place du Béguinage',
     source: 'https://collections.heritage.brussels/fr/institutions/22',
     manager: 'Fabrique d’église Saint-Jean-Baptiste-au-Béguinage',
@@ -387,6 +393,12 @@ export const northernCentrePlaces: Place[] = [
   },
   {
     slug: 'sewer-museum', area: 'marolles', access: 'venue',
+    arrival: {
+      en: 'At the two toll pavilions, follow the museum entrance sign. The visit ends at the other pavilion.',
+      fr: 'Aux deux pavillons d’octroi, suivez le panneau d’entrée du musée. La visite se termine dans l’autre pavillon.',
+      nl: 'Volg bij de twee tolhuisjes het bord naar de museumingang. Het bezoek eindigt in het andere tolhuisje.',
+      zh: '走到两座旧收费亭后，按博物馆入口标志入内。参观结束时会从另一座亭子出来。',
+    },
     pin: 'Sewer Museum / Musée des Égouts', street: 'Porte d’Anderlecht',
     source: 'https://sewermuseum.brussels/plan-your-visit/',
     manager: 'Musées de la Ville de Bruxelles / Musea van de Stad Brussel',

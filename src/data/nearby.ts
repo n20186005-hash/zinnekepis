@@ -15,6 +15,10 @@ export type Place = {
   pin: string;
   /** Override ambiguous destination names for search, directions and the embedded map. */
   mapQuery?: string;
+  /** Use a public approach if routing to the building sends walkers to a side street. */
+  walkQuery?: string;
+  arrival?: Record<Locale, string>;
+  ticketDesk?: { address: string; label: Record<Locale, string> };
   street: string;
   locality?: string;
   showInRelated?: boolean;

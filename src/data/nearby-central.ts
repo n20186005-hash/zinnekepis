@@ -116,6 +116,12 @@ export const centralPlaces: Place[] = [
   },
   {
     slug: 'brussels-city-museum', area: 'centre', access: 'venue',
+    arrival: {
+      en: 'At Rue des Harengs, stay on Grand-Place and look for the Maison du Roi opposite City Hall.',
+      fr: 'À hauteur de la rue des Harengs, restez sur la Grand-Place et cherchez la Maison du Roi face à l’Hôtel de Ville.',
+      nl: 'Blijf bij de Haringstraat op de Grote Markt en zoek het Broodhuis tegenover het stadhuis.',
+      zh: '走到 Rue des Harengs 路口时留在大广场上，找市政厅正对面的国王之家。',
+    },
     pin: 'Brussels City Museum / Maison du Roi', street: 'Grand-Place',
     source: 'https://www.visit.brussels/en/visitors/venue-details.Museum-of-the-City-of-Brussels.231543', checked: '2026-12-17', manager: 'Musées de la Ville de Bruxelles / Musea van de Stad Brussel',
     copy: {
@@ -140,17 +146,31 @@ export const centralPlaces: Place[] = [
   },
   {
     slug: 'bruxella-1238', area: 'centre', access: 'venue',
-    pin: 'Bruxella 1238', street: 'Rue de la Bourse',
+    mapQuery: 'Bruxella 1238, Rue de la Bourse, 1000 Brussels, Belgium',
+    arrival: {
+      en: 'For admission, follow the Bruxella 1238 signs at the Bourse, 80 Boulevard Anspach. Rue de la Bourse runs beside the remains.',
+      fr: 'Pour la visite, suivez les panneaux Bruxella 1238 à la Bourse, boulevard Anspach 80. La rue de la Bourse longe les vestiges.',
+      nl: 'Volg voor een bezoek de borden naar Bruxella 1238 bij de Beurs, Anspachlaan 80. De Beursstraat loopt langs de resten.',
+      zh: '参观请到 Boulevard Anspach 80 号的交易所找 Bruxella 1238 标志。Rue de la Bourse 是遗址旁的侧街。',
+    },
+    pin: 'Bruxella 1238', street: 'Boulevard Anspach 80',
     source: 'https://www.brusselsmuseums.be/en/museums/bruxella-1238',
     copy: {
-      en: ['Bruxella 1238', 'The exposed archaeology of a medieval Franciscan monastery beside the Bourse.', 'Franciscans settled in Brussels in 1238. Excavations uncovered foundations linked to the complex and the burial of John I, Duke of Brabant.', 'Look at the differences between the archaeological foundations and the nineteenth-century stock exchange above street level.', 'Find the site on the Bourse side street and check the visit options before arriving. Allow separate time for the archaeology and beer museum.', 'From outside, show where the excavation fits beside the Bourse. During a visit, check the rules before photographing the remains.'],
-      fr: ['Bruxella 1238', 'Les vestiges d’un couvent franciscain médiéval, à côté de la Bourse.', 'Les Franciscains s’installent à Bruxelles en 1238. Les fouilles ont mis au jour des fondations du couvent et la sépulture de Jean Ier, duc de Brabant.', 'Contrastez ces fondations avec la Bourse du XIXe siècle visible au niveau de la rue.', 'Repérez le site par la rue latérale et vérifiez les modalités de visite. Prévoyez un créneau distinct de celui du musée de la bière.', 'Dehors, montrez le rapport entre la fouille et la Bourse. Pendant la visite, renseignez-vous avant de photographier les vestiges.'],
-      nl: ['Bruxella 1238', 'Archeologische resten van een middeleeuws franciscanenklooster naast de Beurs.', 'De franciscanen vestigden zich in 1238 in Brussel. Bij opgravingen kwamen kloosterfunderingen en het graf van Jan I van Brabant aan het licht.', 'Vergelijk de lage funderingsresten met het negentiende-eeuwse beursgebouw op straatniveau.', 'Zoek de site in de zijstraat van de Beurs en bekijk vooraf de bezoekmogelijkheden. Trek apart tijd uit voor de archeologie en het biermuseum.', 'Laat van buiten zien hoe de vindplaats naast de Beurs ligt. Vraag binnen eerst naar de regels voor foto’s van de resten.'],
-      zh: ['布鲁塞拉 1238 考古遗址', '在证券交易所旁，辨认中世纪方济各会修道院的地下遗迹。', '方济各会于 1238 年在布鲁塞尔落脚。发掘发现了修道院的地基和布拉班特公爵约翰一世的墓葬。', '比较地下的考古地基与地面上十九世纪证券交易所的尺度。', '从交易所侧街找遗址，出发前确认参观方式。考古遗址和啤酒博物馆各自留出时间。', '从外面拍遗址与交易所的空间关系。入内拍遗迹前查问规则。'],
+      en: ['Bruxella 1238', 'The exposed archaeology of a medieval Franciscan monastery beside the Bourse.', 'Franciscans settled in Brussels in 1238. Excavations uncovered foundations linked to the complex and the burial of John I, Duke of Brabant.', 'Look at the differences between the archaeological foundations and the nineteenth-century stock exchange above street level.', 'Check the visit options at the Bourse before arriving. Allow separate time for the archaeology and beer museum.', 'From outside, show where the excavation fits beside the Bourse. During a visit, check the rules before photographing the remains.'],
+      fr: ['Bruxella 1238', 'Les vestiges d’un couvent franciscain médiéval, à côté de la Bourse.', 'Les Franciscains s’installent à Bruxelles en 1238. Les fouilles ont mis au jour des fondations du couvent et la sépulture de Jean Ier, duc de Brabant.', 'Contrastez ces fondations avec la Bourse du XIXe siècle visible au niveau de la rue.', 'Vérifiez les modalités de visite à la Bourse. Prévoyez un créneau distinct de celui du musée de la bière.', 'Dehors, montrez le rapport entre la fouille et la Bourse. Pendant la visite, renseignez-vous avant de photographier les vestiges.'],
+      nl: ['Bruxella 1238', 'Archeologische resten van een middeleeuws franciscanenklooster naast de Beurs.', 'De franciscanen vestigden zich in 1238 in Brussel. Bij opgravingen kwamen kloosterfunderingen en het graf van Jan I van Brabant aan het licht.', 'Vergelijk de lage funderingsresten met het negentiende-eeuwse beursgebouw op straatniveau.', 'Bekijk vooraf de bezoekmogelijkheden in de Beurs. Trek apart tijd uit voor de archeologie en het biermuseum.', 'Laat van buiten zien hoe de vindplaats naast de Beurs ligt. Vraag binnen eerst naar de regels voor foto’s van de resten.'],
+      zh: ['布鲁塞拉 1238 考古遗址', '在证券交易所旁，辨认中世纪方济各会修道院的地下遗迹。', '方济各会于 1238 年在布鲁塞尔落脚。发掘发现了修道院的地基和布拉班特公爵约翰一世的墓葬。', '比较地下的考古地基与地面上十九世纪证券交易所的尺度。', '出发前确认交易所内遗址的参观方式。考古遗址和啤酒博物馆各自留出时间。', '从外面拍遗址与交易所的空间关系。入内拍遗迹前查问规则。'],
     },
   },
   {
     slug: 'royal-galleries-saint-hubert', area: 'centre', access: 'mixed',
+    mapQuery: 'Galerie de la Reine 1, 1000 Bruxelles, Belgique',
+    arrival: {
+      en: 'Look for the glass-roofed arcade on Rue du Marché aux Herbes. The route ends just inside Galerie de la Reine.',
+      fr: 'Repérez le passage vitré rue du Marché aux Herbes. L’itinéraire se termine juste à l’intérieur de la galerie de la Reine.',
+      nl: 'Zoek de overdekte doorgang aan de Grasmarkt. De route eindigt net binnen de Koninginnegalerij.',
+      zh: '在 Rue du Marché aux Herbes 找玻璃顶拱廊，路线终点就在王后长廊入口内。',
+    },
     pin: 'Galeries Royales Saint-Hubert', street: 'Galerie de la Reine',
     source: 'https://www.grsh.be/en/things-to-discover/',
     copy: {
@@ -173,6 +193,12 @@ export const centralPlaces: Place[] = [
   },
   {
     slug: 'saint-nicholas-church', area: 'centre', access: 'worship',
+    arrival: {
+      en: 'If the route ends on Rue de Tabora, turn the corner onto Rue au Beurre for the church façade.',
+      fr: 'Si le trajet s’arrête rue de Tabora, tournez au coin dans la rue au Beurre pour voir la façade de l’église.',
+      nl: 'Eindigt de route in de Taborastraat, sla dan de Boterstraat in voor de voorgevel van de kerk.',
+      zh: '如果导航停在 Rue de Tabora，转进 Rue au Beurre 就能看到教堂正面。',
+    },
     pin: 'Église Saint-Nicolas', street: 'Rue au Beurre',
     source: 'https://www.upbxlcentre.be/eglises/saint-nicolas', manager: 'Unité pastorale de Bruxelles-Centre',
     copy: {
