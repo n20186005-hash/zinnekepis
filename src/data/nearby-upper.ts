@@ -1274,9 +1274,9 @@ export const upperPlaces: Place[] = [
   },
   {
     slug: 'bois-de-la-cambre', area: 'upper', access: 'outdoors',
-    // The two former toll pavilions mark the Avenue Louise entrance to the woods.
-    mapQuery: '50.814444,4.372500',
-    pin: 'Bois de la Cambre entrance, Pavillon Blanc', street: 'Avenue de Diane at Avenue Lloyd George',
+    // The City lists the former toll pavilion at 544. Coordinates alone resolve to no. 107 in walking directions.
+    mapQuery: 'Avenue Louise 544, 1000 Bruxelles, Belgique',
+    pin: 'Bois de la Cambre entrance, Pavillon Blanc', street: 'Avenue Louise 544',
     showInRelated: false,
     source: 'https://www.visit.brussels/en/visitors/venue-details.The-Bois-de-la-Cambre.230548',
     manager: 'Ville de Bruxelles / Stad Brussel',
