@@ -1,5 +1,6 @@
 import { setRequestLocale } from 'next-intl/server';
-import type { Locale } from '@/i18n/routing';
+import { notFound } from 'next/navigation';
+import { routing, type Locale } from '@/i18n/routing';
 import NearbyPlaces from '@/components/NearbyPlaces';
 import HomeStructuredData from '@/components/HomeStructuredData';
 import Header from '@/components/Header';
@@ -28,6 +29,7 @@ export default async function HomePage({
   params: Promise<{ locale: Locale }>;
 }) {
   const { locale } = await params;
+  if (!routing.locales.includes(locale)) notFound();
   setRequestLocale(locale);
 
   return (

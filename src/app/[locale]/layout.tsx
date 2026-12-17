@@ -72,7 +72,8 @@ export async function generateMetadata({
     metadataBase: new URL(SITE_URL),
     title: meta.pageTitle,
     description: meta.pageDescription,
-    robots: { index: true, follow: true },
+    // Leave indexing at its default so Next.js can emit noindex alone on 404s.
+    icons: { icon: '/favicon.ico' },
     alternates: {
       canonical: selfUrl,
       languages: hreflangAlternates(routing.locales, HOME_PATH),
