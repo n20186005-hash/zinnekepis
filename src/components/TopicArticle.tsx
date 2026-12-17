@@ -1,3 +1,5 @@
+import type { Locale } from '@/i18n/routing';
+import WalkingBackup from '@/components/WalkingBackup';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import Link from 'next/link';
 
@@ -16,7 +18,7 @@ export default function TopicArticle({ ns }: { ns: string }) {
   const t = useTranslations(ns as any);
   const ht = useTranslations('header');
   const tt = useTranslations('topics');
-  const locale = useLocale();
+  const locale = useLocale() as Locale;
   const messages = useMessages() as any;
 
   const entry = ns.startsWith('topic.') ? messages?.topic?.[ns.slice(6)] : messages?.[ns];
@@ -131,7 +133,7 @@ export default function TopicArticle({ ns }: { ns: string }) {
       )}
 
       {directionsUrl && (
-        <div className="mb-12 flex justify-center">
+        <div className={ns === 'topic.jeannekeRoute' ? 'mb-12 flex flex-col items-center gap-4' : 'mb-12 flex justify-center'}>
           <a
             href={directionsUrl}
             target="_blank"
@@ -145,6 +147,7 @@ export default function TopicArticle({ ns }: { ns: string }) {
             </svg>
             {tt('directionsLink')}
           </a>
+          {ns === 'topic.jeannekeRoute' && <WalkingBackup destination="jeannekeRoute" locale={locale} />}
         </div>
       )}
 

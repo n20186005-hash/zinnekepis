@@ -1,3 +1,4 @@
+import WalkingBackup from '@/components/WalkingBackup';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -101,6 +102,7 @@ export default async function NearbyPage({ params }: Props) {
               )}
               <li><a className={external} href="https://www.stib-mivb.be/home">{t.transit}</a></li>
             </ul>
+            <WalkingBackup destination={place.slug} locale={locale} />
           </section>
           <GuideSection title={t.photo}>{photos}</GuideSection>
           <section className="space-y-4">
