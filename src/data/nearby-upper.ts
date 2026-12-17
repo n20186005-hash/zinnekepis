@@ -196,10 +196,10 @@ export const upperPlaces: Place[] = [
   {
     slug: 'museum-of-natural-sciences', area: 'upper', access: 'venue',
     arrival: {
-      en: 'From Chaussée de Wavre, turn left onto Rue Vautier. Stay on the pavement to number 29 and follow the museum signs on the right. If Maps flags the last few metres, use the signed visitor path and keep clear of the car park barrier.',
-      fr: 'Depuis la chaussée de Wavre, tournez à gauche rue Vautier. Suivez le trottoir jusqu’au 29 et repérez les panneaux du musée à droite. Si la carte signale un accès limité à l’arrivée, prenez le chemin indiqué pour les visiteurs et restez à l’écart de la barrière du parking.',
-      nl: 'Sla vanaf de Waversesteenweg links de Vautierstraat in. Volg het voetpad tot nummer 29 en let rechts op de museumborden. Meldt de kaart een beperking op het laatste stukje, volg dan de bezoekersroute en blijf weg van de slagboom van de parking.',
-      zh: '从 Chaussée de Wavre 左转进入 Rue Vautier，沿人行道走到 29 号，看右侧博物馆标志。若地图提示最后几米通行受限，请沿游客指示步行入馆，避开停车场道闸。',
+      en: 'From Chaussée de Wavre, turn left onto Rue Vautier. At number 29 on the right, follow the pedestrian signs towards the dinosaur statue beside the main entrance. If Maps stops at the car park barrier, keep clear of the vehicle lane and continue to the ticket desks inside. The separate wooden walkway to the cloakrooms requires a security escort.',
+      fr: 'Depuis la chaussée de Wavre, tournez à gauche rue Vautier. Au 29, à droite, suivez les indications piétonnes vers la statue du dinosaure près de l’entrée principale. Si le guidage s’arrête à la barrière du parking, restez hors de la voie des voitures et poursuivez jusqu’aux guichets dans le hall. La passerelle en bois vers les vestiaires nécessite l’accompagnement d’un agent de sécurité.',
+      nl: 'Sla vanaf de Waversesteenweg links de Vautierstraat in. Volg bij nummer 29 rechts de voetgangersborden naar het dinosaurusbeeld bij de hoofdingang. Stopt de navigatie bij de slagboom van de parking, blijf dan uit de rijstrook en loop door tot de kassa’s in de hal. De houten loopbrug naar de vestiaire mag je alleen met een beveiligingsmedewerker gebruiken.',
+      zh: '从 Chaussée de Wavre 左转进入 Rue Vautier。走到右侧 29 号，按行人标志朝正门旁的恐龙雕像走。若导航在停车场道闸处结束，请避开车道，继续步行到正门内的售票大厅。另有一条木质通道通往寄存处，需由安保人员陪同通行。',
     },
     pin: 'Museum of Natural Sciences / Institut des Sciences naturelles', street: 'Rue Vautier 29',
     source: 'https://www.naturalsciences.be/en/museum',
