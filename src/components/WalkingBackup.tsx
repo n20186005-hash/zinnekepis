@@ -60,10 +60,10 @@ const notes: Partial<Record<string, Record<Locale, string>>> = {
     zh: '穿过步行广场，走到 11 号 Autoworld 游客入口，避开车辆道闸。',
   },
   'house-of-european-history': {
-    en: 'Enter Leopold Park at the gate opposite Place Jean Rey. Follow the park path to the central entrance of the Eastman building at Rue Belliard 135. The turning near number 133 leads to the accessible parking spaces.',
-    fr: 'Entrez dans le parc Léopold par la grille en face de la place Jean Rey. Suivez le chemin du parc jusqu’à l’entrée centrale du bâtiment Eastman, au 135 rue Belliard. Le virage près du nº 133 mène aux places de stationnement réservées.',
-    nl: 'Ga het Leopoldpark in via het hek tegenover het Jean Reyplein. Volg het parkpad naar de centrale ingang van het Eastmangebouw aan de Belliardstraat 135. De afslag bij nummer 133 leidt naar de parkeerplaatsen voor bezoekers met beperkte mobiliteit.',
-    zh: '从 Place Jean Rey 对面的园门进入利奥波德公园，沿园内步道走到 Rue Belliard 135 号 Eastman 大楼中央的游客入口。约 133 号的转入口通往无障碍停车位。',
+    en: 'Enter Leopold Park at the gate opposite Place Jean Rey. Follow the paved park path to the foot of the central entrance steps of the Eastman building at Rue Belliard 135. The turning near number 133 leads to the accessible parking spaces.',
+    fr: 'Entrez dans le parc Léopold par la grille en face de la place Jean Rey. Suivez le chemin pavé jusqu’au pied de l’escalier de l’entrée centrale du bâtiment Eastman, au 135 rue Belliard. Le virage près du nº 133 mène aux places de stationnement réservées.',
+    nl: 'Ga het Leopoldpark in via het hek tegenover het Jean Reyplein. Volg het verharde parkpad tot aan de voet van de trap bij de centrale ingang van het Eastmangebouw aan de Belliardstraat 135. De afslag bij nummer 133 leidt naar de parkeerplaatsen voor bezoekers met beperkte mobiliteit.',
+    zh: '从 Place Jean Rey 对面的园门进入利奥波德公园，沿园内铺装步道走到 Rue Belliard 135 号 Eastman 大楼公园侧正门的台阶下。约 133 号的转入口通往无障碍停车位。',
   },
   'brussels-tram-museum': {
     en: 'At the Rue du Leybeek corner, follow the museum’s pedestrian path to the entrance at Avenue de Tervuren 364B. Look for the bicycle racks near the entrance and check the museum calendar before setting out.',

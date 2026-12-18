@@ -47,7 +47,18 @@ export const walkingRoutes: Partial<Record<string, Walk>> = {
   'grand-place': { oneClick: viaWalk(zinneke, bourse, '50.8466827,4.3525588'), via: 'Rue de la Bourse', links: [leg(zinneke, bourse), leg(bourse, '50.8466827,4.3525588')] },
   'grand-hospice': { links: [leg(zinneke, '50.8534404,4.3500962')] },
   'van-buuren-museum-and-gardens': { oneClick: viaWalk(zinneke, halle, '50.810078,4.3539145'), via: 'Porte de Hal', links: [leg(zinneke, halle), leg(halle, '50.810078,4.3539145')] },
-  'house-of-european-history': { via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.83981,4.37881', 'fossgis_valhalla_foot')] },
+  'house-of-european-history': {
+    oneClick: graphHopperWalk(
+      ...royaleFootway,
+      '50.840180,4.379270', // Park gate opposite Place Jean Rey.
+      '50.8400843,4.3791699',
+      '50.8400312,4.3791208',
+      '50.8398661,4.3788565',
+      '50.8398172,4.3788143', // Foot of the Eastman building's front steps.
+    ),
+    via: 'Place Royale',
+    links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.83981,4.37881', 'fossgis_valhalla_foot')],
+  },
   'la-fonderie': { links: [leg(zinneke, '50.852407,4.3358083')] },
   'fashion-and-lace-museum': { links: [leg(zinneke, '50.8457586,4.3519518')] },
   'brel-foundation': { links: [leg(zinneke, '50.8442468,4.3519997')] },
