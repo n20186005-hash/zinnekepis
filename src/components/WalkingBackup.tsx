@@ -30,6 +30,13 @@ const downloadTrack = {
   zh: '下载 GPX 供步行导航应用使用',
 };
 
+const osmandTrackHelp = {
+  en: 'In OsmAnd, choose “Follow track” and leave “Attach to the roads” off to keep the footpath to the entrance.',
+  fr: 'Dans OsmAnd, choisissez « Suivre la trace » et laissez « Déplacer sur les routes » désactivé pour garder le chemin piéton jusqu’à l’entrée.',
+  nl: 'Kies in OsmAnd ‘Volg de track’ en laat ‘Aan wegen koppelen’ uit om het voetpad naar de ingang te blijven volgen.',
+  zh: '在 OsmAnd 中选择「跟随轨迹」，关闭「依附于道路」，沿原轨迹的人行道走到正门。',
+};
+
 const notes: Partial<Record<string, Record<Locale, string>>> = {
   grandPlaceRoute: {
     en: 'Start on Grand Place. Follow Rue de la Bourse outside the building, then continue to Het Zinneke.',
@@ -126,6 +133,7 @@ export default function WalkingBackup({ destination, locale }: { destination: st
           <>
             <a className={link} href={trackViewer || walk.oneClick}>{routeOptions[locale][0]}</a>
             {gpx && <p><a className={link} href={gpx} download>{downloadTrack[locale]}</a></p>}
+            {gpx && <p>{osmandTrackHelp[locale]}</p>}
             <details>
               <summary className="cursor-pointer py-1">{routeOptions[locale][1]}</summary>
               {steps}
