@@ -1,8 +1,11 @@
-import { useTranslations } from 'next-intl';
+import WalkingBackup from '@/components/WalkingBackup';
+import type { Locale } from '@/i18n/routing';
+import { useLocale, useTranslations } from 'next-intl';
 import { ATTRACTION, MAPS_EMBED_URL } from '@/lib/site';
 
 export default function MapEmbed() {
   const t = useTranslations('mapSection');
+  const locale = useLocale() as Locale;
   const footer = useTranslations('footer');
 
   return (
@@ -54,6 +57,10 @@ export default function MapEmbed() {
               <line x1="10" y1="14" x2="21" y2="3" />
             </svg>
           </a>
+        </div>
+
+        <div className="mt-5 mx-auto max-w-fit">
+          <WalkingBackup destination="grandPlaceRoute" locale={locale} />
         </div>
 
         <div

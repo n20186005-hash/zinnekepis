@@ -544,18 +544,18 @@
   },
   "topicRoute": {
     "pageTitle": "Zinneke Pis naar Manneken Pis: afstand, wandelroute & kaart",
-    "pageDescription": "Hoe ver Zinneke Pis van Manneken Pis ligt in Brussel: ongeveer 0,6 km en 8 minuten wandelen, met stap-voor-stap straten, alternatieven en hoe je Jeanneke Pis en de Grote Markt meeneemt.",
+    "pageDescription": "Hoe ver Zinneke Pis van Manneken Pis ligt in Brussel: ongeveer 680 m en 9 minuten wandelen, met stap-voor-stap straten, alternatieven en hoe je Jeanneke Pis en de Grote Markt meeneemt.",
     "title": "Zinneke Pis naar Manneken Pis",
     "intro": "Zinneke Pis (Het Zinneke) en Manneken Pis liggen dicht genoeg bij elkaar voor één korte wandeling. De route loopt van de Kartuizersstraat door de winkelstraten naar de Stoofstraat naast de Grote Markt, en is vrijwel volledig vlak.",
     "factsTitle": "Afstand en tijd",
     "facts": [
       {
         "label": "Wandelafstand",
-        "value": "Ongeveer 0,6 km van de Kartuizersstraat 35 naar de Stoofstraat, afhankelijk van het voetpad dat je volgt."
+        "value": "Via de Rijkeklarenstraat is het ongeveer 680 meter of negen minuten wandelen."
       },
       {
         "label": "Wandeltijd",
-        "value": "Ongeveer 8 minuten op normaal tempo, of 10 tot 15 minuten met fotostops en straatoversteken."
+        "value": "Ongeveer 9 minuten op normaal tempo, of 10 tot 15 minuten met fotostops en straatoversteken."
       },
       {
         "label": "Moeilijkheidsgraad",
@@ -567,28 +567,26 @@
       },
       {
         "label": "Jeanneke Pis erbij",
-        "value": "Vanaf Manneken Pis loop je verder de Impasse de la Fidélité in, ongeveer 2 minuten extra."
+        "value": "Ga voor Jeanneke Pis naar de Beenhouwersstraat en sla de Getrouwheidsgang in. Er is ook een aparte wandelroute vanaf Het Zinneke naar de fontein."
       },
       {
         "label": "Gecontroleerd",
-        "value": "Stappen en afstand gecontroleerd aan de hand van routeberekeningen in oktober 2026."
+        "value": "De wandelroute op OpenStreetMap is in december 2026 gecontroleerd."
       }
     ],
     "stepsTitle": "Wandelbeschrijving",
     "steps": [
-      "Verlaat Het Zinneke bij Kartuizersstraat 35 in noordelijke richting langs de straat",
-      "Loop verder richting Nieuwstraat, de belangrijkste winkelstraat van het centrum",
-      "Volg de Nieuwstraat zuidwaarts langs de winkelpanden",
-      "Ga richting het Munthof en vervolg het zuidelijke deel van de Nieuwstraat",
-      "Draai richting Grasmarkt of Kleerkopersstraat om naar de oude kern te gaan",
-      "Sla in op de Stoofstraat — Manneken Pis staat op de hoek",
-      "Optioneel: loop door naar de Impasse de la Fidélité voor Jeanneke Pis"
+      "Loop vanaf Het Zinneke naar de Sint-Kristoffelsstraat. Steek de Van Arteveldestraat over en volg de Sint-Kristoffelsstraat verder.",
+      "Sla linksaf de Rijkeklarenstraat in en daarna rechtsaf de Anspachlaan op.",
+      "Ga links de Bijstandsstraat in en daarna rechts de Kolenmarkt op.",
+      "Sla linksaf de Lievevrouwbroersstraat in en loop door tot aan de Stoofstraat.",
+      "De fontein staat op de hoek van de Stoofstraat en de Eikstraat."
     ],
     "faqTitle": "Vragen over de wandeling",
     "faq": [
       {
         "question": "Hoe ver ligt Zinneke Pis van Manneken Pis?",
-        "answer": "Ongeveer 0,6 km, ofwel een kleine 8 minuten wandelen over vlakke stadsstraten."
+        "answer": "Via de Rijkeklarenstraat is het ongeveer 680 meter of negen minuten wandelen."
       },
       {
         "question": "Kan je van Zinneke Pis naar Manneken Pis wandelen?",
@@ -596,11 +594,11 @@
       },
       {
         "question": "Is er een metro of tram tussen beide?",
-        "answer": "Openbaar vervoer is op zo'n korte afstand de moeite niet, maar metrostation De Brouckère is het dichtstbijzijnde station en ligt tussen de twee beelden in."
+        "answer": "Er rijdt geen rechtstreekse metro of tram tussen de beelden. Te voet hoef je niet om te lopen naar een halte."
       },
       {
         "question": "Hoe geraak ik van Zinneke Pis bij Jeanneke Pis?",
-        "answer": "Wandel eerst naar Manneken Pis (ongeveer 8 minuten) en loop dan door naar de Impasse de la Fidélité, ongeveer 2 minuten verder."
+        "answer": "Ga voor Jeanneke Pis naar de Beenhouwersstraat en sla de Getrouwheidsgang in. Er is ook een aparte wandelroute vanaf Het Zinneke naar de fontein."
       },
       {
         "question": "Is de route rolstoeltoegankelijk?",
@@ -608,7 +606,7 @@
       },
       {
         "question": "Wat ligt er nog onderweg?",
-        "answer": "De winkelstraat Nieuwstraat, het Munthof en uiteindelijk de Grote Markt, op ongeveer 10 minuten van Het Zinneke."
+        "answer": "Je komt langs de Rijkeklarenstraat en de winkels aan de Kolenmarkt."
       }
     ],
     "related": [
@@ -715,7 +713,7 @@
       "sections": [
         {
           "title": "Metro: De Brouckère is de beste halte",
-          "body": "Station De Brouckère (lijnen 1 en 5) is het dichtstbijzijnde metrostation van het beeld, op ongeveer 8 minuten wandelen. Volg daarna de Nieuwstraat noordwaarts en sla de Kartuizersstraat in.\n\nStation Brussel-Centraal wordt door dezelfde lijnen 1 en 5 bediend en ligt iets verder lopen, op 10-12 minuten, maar is handig als je met de trein aankomt."
+          "body": "Neem uitgang 3 van De Brouckère (metrolijnen 1 en 5). Steek het plein over richting Anspachlaan en wandel verder naar de Kartuizersstraat. Reken op ongeveer negen minuten.\n\nStation Brussel-Centraal wordt door dezelfde lijnen 1 en 5 bediend en ligt iets verder lopen, op 10-12 minuten, maar is handig als je met de trein aankomt."
         },
         {
           "title": "Met de trein: Centraal en Zuid",
@@ -855,7 +853,7 @@
         },
         {
           "question": "Kan ik het combineren met Manneken Pis?",
-          "answer": "Ja. Manneken Pis ligt onderweg tussen de Grote Markt en de Kartuizerwijk als je via de Nieuwstraat loopt, en op ongeveer 8 minuten van Het Zinneke in de andere richting."
+          "answer": "Ja. Bezoek Manneken Pis in de Stoofstraat en keer terug naar de Grote Markt om richting de Beurs te lopen."
         },
         {
           "question": "Is er een kortere weg?",
@@ -1343,7 +1341,7 @@
         },
         {
           "title": "Er komen vanuit Zinneke Pis",
-          "body": "De wandeling van de Kartuizersstraat 35 naar Manneken Pis is ongeveer 0,6 km en 8 minuten, via de Nieuwstraat en de Place de la Monnaie. Doe je Zinneke Pis - Manneken Pis - Grote Markt in die volgorde, dan houd je het rustige beeld eerst en de menigten als laatste.\n\nOnze stapsgewijze routepagina beschrijft de straten in detail."
+          "body": "Via de Rijkeklarenstraat is het ongeveer 680 meter of negen minuten wandelen. Sla linksaf de Lievevrouwbroersstraat in en loop door tot aan de Stoofstraat. De fontein staat op de hoek van de Stoofstraat en de Eikstraat."
         }
       ],
       "facts": [
@@ -1375,7 +1373,7 @@
       "faq": [
         {
           "question": "Hoe ver is Manneken Pis van Zinneke Pis?",
-          "answer": "Ongeveer 0,6 km, of 8 minuten wandelen via de Nieuwstraat en de Place de la Monnaie."
+          "answer": "Via de Rijkeklarenstraat is het ongeveer 680 meter of negen minuten wandelen."
         },
         {
           "question": "Is Manneken Pis gratis te bezoeken?",

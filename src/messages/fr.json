@@ -544,18 +544,18 @@
   },
   "topicRoute": {
     "pageTitle": "Zinneke Pis – Manneken Pis : distance, itinéraire à pied et carte",
-    "pageDescription": "Distance entre Zinneke Pis et Manneken Pis à Bruxelles : environ 0,6 km et 8 minutes de marche, avec les rues à suivre, les alternatives et comment y ajouter Jeanneke Pis et la Grand-Place.",
+    "pageDescription": "Distance entre Zinneke Pis et Manneken Pis à Bruxelles : environ 680 m et 9 minutes de marche, avec les rues à suivre, les alternatives et comment y ajouter Jeanneke Pis et la Grand-Place.",
     "title": "De Zinneke Pis au Manneken Pis",
     "intro": "Zinneke Pis (Het Zinneke) et le Manneken Pis sont assez proches pour être réunis dans une seule courte promenade. L'itinéraire part de la rue des Chartreux, traverse les rues commerçantes et rejoint la rue de l'Étuve, près de la Grand-Place, sur un parcours presque entièrement plat.",
     "factsTitle": "Distance et durée",
     "facts": [
       {
         "label": "Distance à pied",
-        "value": "Environ 0,6 km entre le 35 rue des Chartreux et la rue de l'Étuve, selon le trottoir emprunté."
+        "value": "Comptez environ neuf minutes pour les 680 m à pied par la rue des Riches Claires."
       },
       {
         "label": "Durée de marche",
-        "value": "Environ 8 minutes à allure normale, ou 10 à 15 minutes avec les arrêts photo et les traversées."
+        "value": "Environ 9 minutes à allure normale, ou 10 à 15 minutes avec les arrêts photo et les traversées."
       },
       {
         "label": "Difficulté",
@@ -567,28 +567,26 @@
       },
       {
         "label": "Ajouter la Jeanneke Pis",
-        "value": "Depuis le Manneken Pis, poursuivez dans l'impasse de la Fidélité, environ 2 minutes de plus."
+        "value": "Pour voir Jeanneke Pis, rejoignez la rue des Bouchers et prenez l’impasse de la Fidélité. Un autre itinéraire part de Het Zinneke pour rejoindre cette fontaine."
       },
       {
         "label": "Vérifié",
-        "value": "Étapes et distance vérifiées par rapport au calcul d’itinéraire en octobre 2026."
+        "value": "Itinéraire OpenStreetMap vérifié en décembre 2026."
       }
     ],
     "stepsTitle": "Itinéraire pas à pas",
     "steps": [
-      "Quittez Het Zinneke au 35 rue des Chartreux en remontant la rue vers le nord",
-      "Continuez vers la rue Neuve, la principale rue commerçante du centre",
-      "Suivez la rue Neuve vers le sud en longeant les commerces",
-      "Poursuivez vers la place de la Monnaie et l'extrémité sud de la rue Neuve",
-      "Obliquez vers la rue du Marché aux Herbes ou la rue des Fripiers pour rejoindre le centre ancien",
-      "Tournez vers la rue de l'Étuve : le Manneken Pis est à l'angle",
-      "Option : poursuivez dans l'impasse de la Fidélité pour la Jeanneke Pis"
+      "Depuis Het Zinneke, rejoignez la rue Saint-Christophe. Traversez la rue Van Artevelde et poursuivez dans la rue Saint-Christophe.",
+      "Tournez à gauche rue des Riches Claires, puis à droite boulevard Anspach.",
+      "Prenez à gauche la rue de Bon Secours, puis à droite la rue du Marché au Charbon.",
+      "Tournez à gauche rue des Grands Carmes et continuez jusqu’à la rue de l’Étuve.",
+      "La fontaine se trouve à l’angle de la rue de l’Étuve et de la rue du Chêne."
     ],
     "faqTitle": "Questions sur la promenade",
     "faq": [
       {
         "question": "Quelle distance sépare Zinneke Pis du Manneken Pis ?",
-        "answer": "Environ 0,6 km, soit à peine 8 minutes de marche sur des rues plates."
+        "answer": "Comptez environ neuf minutes pour les 680 m à pied par la rue des Riches Claires."
       },
       {
         "question": "Peut-on aller de Zinneke Pis au Manneken Pis à pied ?",
@@ -596,11 +594,11 @@
       },
       {
         "question": "Y a-t-il un métro ou un tram entre les deux ?",
-        "answer": "Sur une distance aussi courte, les transports n'apportent rien de plus, mais la station De Brouckère est la plus proche et se situe entre les deux statues."
+        "answer": "Aucun métro ni tram ne relie directement les deux statues. À pied, vous évitez le détour par un arrêt."
       },
       {
         "question": "Comment rejoindre la Jeanneke Pis depuis Zinneke Pis ?",
-        "answer": "Rejoignez d'abord le Manneken Pis (environ 8 minutes), puis continuez dans l'impasse de la Fidélité, environ 2 minutes de plus."
+        "answer": "Pour voir Jeanneke Pis, rejoignez la rue des Bouchers et prenez l’impasse de la Fidélité. Un autre itinéraire part de Het Zinneke pour rejoindre cette fontaine."
       },
       {
         "question": "Le trajet est-il accessible aux personnes à mobilité réduite ?",
@@ -608,7 +606,7 @@
       },
       {
         "question": "Que voir sur le chemin ?",
-        "answer": "La rue Neuve et ses commerces, la place de la Monnaie, puis la Grand-Place, à environ 10 minutes de Het Zinneke."
+        "answer": "Vous passerez par la rue des Riches Claires et les commerces de la rue du Marché au Charbon."
       }
     ],
     "related": [
@@ -715,7 +713,7 @@
       "sections": [
         {
           "title": "Métro : De Brouckère est le bon arrêt",
-          "body": "La station De Brouckère (lignes 1 et 5) est l'arrêt de métro le plus proche de la statue, à environ 8 minutes de marche. Suivez ensuite la rue Neuve vers le nord et prenez la rue des Chartreux.\n\nLa gare de Bruxelles-Central est desservie par les mêmes lignes 1 et 5 et est un peu plus loin à pied, à 10 à 12 minutes, mais elle est pratique si vous arrivez en train."
+          "body": "À De Brouckère (métro 1 et 5), prenez la sortie 3. Traversez la place vers le boulevard Anspach et poursuivez vers la rue des Chartreux. Comptez environ neuf minutes à pied.\n\nLa gare de Bruxelles-Central est desservie par les mêmes lignes 1 et 5 et est un peu plus loin à pied, à 10 à 12 minutes, mais elle est pratique si vous arrivez en train."
         },
         {
           "title": "En train : gares Centrale et du Midi",
@@ -855,7 +853,7 @@
         },
         {
           "question": "Peut-on combiner avec Manneken Pis ?",
-          "answer": "Oui. Manneken Pis se trouve sur le chemin entre la Grand-Place et le quartier des Chartreux si vous passez par la rue Neuve, et à environ 8 minutes de Het Zinneke dans l'autre sens."
+          "answer": "Oui. Allez voir Manneken Pis rue de l’Étuve, puis revenez sur la Grand-Place pour repartir vers la Bourse."
         },
         {
           "question": "Existe-t-il un chemin plus court ?",
@@ -1343,7 +1341,7 @@
         },
         {
           "title": "Y aller depuis Zinneke Pis",
-          "body": "La marche de la rue des Chartreux 35 à Manneken Pis fait environ 0,6 km et 8 minutes, via la rue Neuve et la place de la Monnaie. Faire Zinneke Pis → Manneken Pis → Grand-Place dans cet ordre garde la statue calme d'abord et la foule en dernier.\n\nNotre page d'itinéraire détaille les rues étape par étape."
+          "body": "Comptez environ neuf minutes pour les 680 m à pied par la rue des Riches Claires. Tournez à gauche rue des Grands Carmes et continuez jusqu’à la rue de l’Étuve. La fontaine se trouve à l’angle de la rue de l’Étuve et de la rue du Chêne."
         }
       ],
       "facts": [
@@ -1375,7 +1373,7 @@
       "faq": [
         {
           "question": "Quelle distance sépare Manneken Pis de Zinneke Pis ?",
-          "answer": "Environ 0,6 km, soit 8 minutes de marche via la rue Neuve et la place de la Monnaie."
+          "answer": "Comptez environ neuf minutes pour les 680 m à pied par la rue des Riches Claires."
         },
         {
           "question": "Manneken Pis est-il gratuit ?",

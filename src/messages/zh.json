@@ -544,18 +544,18 @@
   },
   "topicRoute": {
     "pageTitle": "Zinneke Pis 到小尿童：距离、步行路线与地图",
-    "pageDescription": "布鲁塞尔 Zinneke Pis 到小尿童 Manneken Pis 有多远：约 0.6 公里、步行约 8 分钟，附逐段街道说明、交通替代方案，以及如何串联女性小尿童与大广场。",
+    "pageDescription": "布鲁塞尔 Zinneke Pis 到小尿童 Manneken Pis 有多远：约 680 米、步行约 9 分钟，附逐段街道说明、交通替代方案，以及如何串联女性小尿童与大广场。",
     "title": "从 Zinneke Pis 走到小尿童",
     "intro": "Zinneke Pis（Het Zinneke）与小尿童 Manneken Pis 距离很近，完全可以安排在同一段短程步行里。路线从夏特勒街穿过购物街，接到大广场旁的 Stoofstraat，几乎全程平坦。",
     "factsTitle": "距离与时间",
     "facts": [
       {
         "label": "步行距离",
-        "value": "从夏特勒街 35 号到 Stoofstraat 约 0.6 公里，视选择哪一侧人行道略有差异。"
+        "value": "经 Rue des Riches Claires 步行约 680 米，需约 9 分钟。"
       },
       {
         "label": "步行时间",
-        "value": "按正常速度约 8 分钟；若加上拍照与穿越马路，约 10 至 15 分钟。"
+        "value": "按正常速度约 9 分钟；若加上拍照与穿越马路，约 10 至 15 分钟。"
       },
       {
         "label": "难度",
@@ -567,28 +567,26 @@
       },
       {
         "label": "顺道加入女性小尿童",
-        "value": "到小尿童后继续走进 Impasse de la Fidélité，约再 2 分钟。"
+        "value": "去撒尿小妹喷泉，先到 Rue des Bouchers，再转进 Impasse de la Fidélité。站内另有从撒尿小狗雕像出发的步行指南。"
       },
       {
         "label": "核对",
-        "value": "路线步骤与距离已于 2026 年 10 月对照地图路线核算。"
+        "value": "已于 2026 年 12 月核对 OpenStreetMap 步行路线。"
       }
     ],
     "stepsTitle": "分段步行指引",
     "steps": [
-      "在夏特勒街 35 号的 Het Zinneke 出发，沿街道朝北前进",
-      "继续前往 Nieuwstraat，这是市中心最主要的购物街",
-      "沿 Nieuwstraat 往南穿过商店区",
-      "接往 Munthof 广场，并继续沿着 Nieuwstraat 南段前进",
-      "转入 Grasmarkt 或 Kleerkopersstraat，往旧城区方向走",
-      "转入 Stoofstraat——小尿童就在转角处",
-      "可选择继续走进 Impasse de la Fidélité 参观女性小尿童"
+      "从撒尿小狗雕像走向 Rue Saint-Christophe，穿过 Rue Van Artevelde 后沿原街继续走。",
+      "左转进入 Rue des Riches Claires，再右转沿 Boulevard Anspach 走。",
+      "左转进入 Rue de Bon Secours，再右转进入 Rue du Marché au Charbon。",
+      "左转进入 Rue des Grands Carmes，沿街走到 Rue de l’Étuve。",
+      "在 Rue de l’Étuve 与 Rue du Chêne 的街角找撒尿小童喷泉。"
     ],
     "faqTitle": "关于这段步行路线的常见问题",
     "faq": [
       {
         "question": "Zinneke Pis 离小尿童有多远？",
-        "answer": "约 0.6 公里，沿平坦的街道步行不到 8 分钟。"
+        "answer": "经 Rue des Riches Claires 步行约 680 米，需约 9 分钟。"
       },
       {
         "question": "可以从 Zinneke Pis 走到小尿童吗？",
@@ -596,11 +594,11 @@
       },
       {
         "question": "两座雕像之间有地铁或电车吗？",
-        "answer": "距离这么短，搭公共交通并不划算；不过 De Brouckère 地铁站就在两者之间，是最近的车站。"
+        "answer": "两座雕像之间没有直达的地铁或电车，步行可以省去绕路找车站的时间。"
       },
       {
         "question": "怎么从 Zinneke Pis 去女性小尿童？",
-        "answer": "先走到小尿童（约 8 分钟），再继续进入 Impasse de la Fidélité，约多 2 分钟。"
+        "answer": "去撒尿小妹喷泉，先到 Rue des Bouchers，再转进 Impasse de la Fidélité。站内另有从撒尿小狗雕像出发的步行指南。"
       },
       {
         "question": "这条路线适合轮椅吗？",
@@ -608,7 +606,7 @@
       },
       {
         "question": "沿途还有什么？",
-        "answer": "购物街 Nieuwstraat、Munthof 广场，最后是大广场，距离 Het Zinneke 约 10 分钟。"
+        "answer": "沿途经过 Rue des Riches Claires 和 Rue du Marché au Charbon 沿街的商店。"
       }
     ],
     "related": [
@@ -715,7 +713,7 @@
       "sections": [
         {
           "title": "地铁：De Brouckère 是最佳站点",
-          "body": "De Brouckère 站（1 号线和 5 号线）是离雕像最近的地铁站，步行约 8 分钟。出站后沿 Rue Neuve 向北，再转入 Rue des Chartreux。\n\n布鲁塞尔中央车站同样有 1 号线和 5 号线，步行稍远，约 10–12 分钟，但乘火车抵达时很方便。"
+          "body": "乘地铁 1 号线或 5 号线到 De Brouckère，从 3 号出口出站。穿过广场朝 Boulevard Anspach 走，再往 Rue des Chartreux 方向步行，全程约 9 分钟。\n\n布鲁塞尔中央车站同样有 1 号线和 5 号线，步行稍远，约 10–12 分钟，但乘火车抵达时很方便。"
         },
         {
           "title": "乘火车：中央车站与南站",
@@ -855,7 +853,7 @@
         },
         {
           "question": "可以和小尿童一起游览吗？",
-          "answer": "可以。如果你走 Rue Neuve，小尿童位于大广场与夏特勒区之间的路上；从 Het Zinneke 反向步行约 8 分钟也可达。"
+          "answer": "可以。先到 Rue de l’Étuve 看撒尿小童，再回大广场，朝交易所方向走。"
         },
         {
           "question": "有更短的路吗？",
@@ -1343,7 +1341,7 @@
         },
         {
           "title": "从 Zinneke Pis 前往",
-          "body": "从 Rue des Chartreux 35 号步行到小便童约 0.6 公里、8 分钟，经 Rue Neuve 和 Monnaie 广场。按 Zinneke Pis → 小便童 → 大广场的顺序，可以把安静的雕像放在前面、人流放在最后。\n\n我们的分步路线页详细列出了要走的街道。"
+          "body": "经 Rue des Riches Claires 步行约 680 米，需约 9 分钟。 左转进入 Rue des Grands Carmes，沿街走到 Rue de l’Étuve。 在 Rue de l’Étuve 与 Rue du Chêne 的街角找撒尿小童喷泉。"
         }
       ],
       "facts": [
@@ -1375,7 +1373,7 @@
       "faq": [
         {
           "question": "小便童离小便犬有多远？",
-          "answer": "约 0.6 公里，经 Rue Neuve 和 Monnaie 广场步行约 8 分钟。"
+          "answer": "经 Rue des Riches Claires 步行约 680 米，需约 9 分钟。"
         },
         {
           "question": "小便童免费参观吗？",

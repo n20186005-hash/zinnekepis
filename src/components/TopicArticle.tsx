@@ -1,4 +1,5 @@
 import type { Locale } from '@/i18n/routing';
+import { walkingRoutes } from '@/data/walking-routes';
 import WalkingBackup from '@/components/WalkingBackup';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import Link from 'next/link';
@@ -27,7 +28,15 @@ export default function TopicArticle({ ns }: { ns: string }) {
   const steps = (entry?.steps || []) as string[];
   const faq = (entry?.faq || []) as QA[];
   const related = (entry?.related || []) as string[];
-  const directionsUrl = entry?.directionsUrl as string | undefined;
+  const key = ns.replace(/^topic\./, '');
+  const relatedWalk: Record<string, string> = {
+    mannekenPis: 'route', jeannekePis: 'jeannekeRoute',
+    locationAndMap: 'grandPlaceRoute', rueDesChartreux: 'grandPlaceRoute',
+  };
+  const guide = relatedWalk[key];
+  const destination = guide === 'route' ? 'topicRoute' : guide ?? key;
+  const routeEntry = guide === 'route' ? messages.topicRoute : guide ? messages.topic[guide] : entry;
+  const directionsUrl = routeEntry?.directionsUrl as string | undefined;
 
   return (
     <article className="mx-auto max-w-3xl px-4 pb-10 pt-24 sm:px-6 sm:pb-14">
@@ -133,7 +142,8 @@ export default function TopicArticle({ ns }: { ns: string }) {
       )}
 
       {directionsUrl && (
-        <div className={ns === 'topic.jeannekeRoute' ? 'mb-12 flex flex-col items-center gap-4' : 'mb-12 flex justify-center'}>
+        <div className={walkingRoutes[destination] ? 'mb-12 flex flex-col items-center gap-4' : 'mb-12 flex justify-center'}>
+          {guide && <p className="font-medium">{tt(`${guide}.linkTitle` as any)}</p>}
           <a
             href={directionsUrl}
             target="_blank"
@@ -147,7 +157,7 @@ export default function TopicArticle({ ns }: { ns: string }) {
             </svg>
             {tt('directionsLink')}
           </a>
-          {ns === 'topic.jeannekeRoute' && <WalkingBackup destination="jeannekeRoute" locale={locale} />}
+          <WalkingBackup destination={destination} locale={locale} />
         </div>
       )}
 

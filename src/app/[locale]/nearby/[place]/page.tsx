@@ -71,7 +71,7 @@ export default async function NearbyPage({ params }: Props) {
             <nav className="mb-6 text-sm"><Link className="underline" href={`/${locale}#nearby`}>{t.back}</Link> · {t.areas[place.area]}</nav>
             <div className={!place.photo ? "max-w-3xl" : "grid items-center gap-8 md:grid-cols-2"}>
               <div>
-                <h1 className="text-4xl font-bold leading-tight sm:text-5xl">{name}</h1>
+                <h1 className="text-4xl font-bold leading-tight hyphens-auto [overflow-wrap:anywhere] sm:text-5xl">{name}</h1>
                 <p className="mt-4 max-w-xl text-lg leading-relaxed">{introduction}</p>
                 <a className="mt-5 inline-block rounded-md bg-white px-4 py-2 text-sm font-semibold text-nature-900" href={mapUrl}>{t.map}</a>
               </div>
@@ -103,6 +103,7 @@ export default async function NearbyPage({ params }: Props) {
               <li><a className={external} href="https://www.stib-mivb.be/home">{t.transit}</a></li>
             </ul>
             <WalkingBackup destination={place.slug} locale={locale} />
+            {place.ticketDesk && <WalkingBackup destination="magritte-ticket-desk" locale={locale} />}
           </section>
           <GuideSection title={t.photo}>{photos}</GuideSection>
           <section className="space-y-4">
