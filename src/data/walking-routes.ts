@@ -16,7 +16,8 @@ type Walk = { links: [string] } | { links: [string, string]; via: string };
 export const walkingRoutes: Partial<Record<string, Walk>> = {
   'grandPlaceRoute': { via: 'Rue de la Bourse', links: [leg('50.8466827,4.3525588', bourse), leg(bourse, zinneke)] },
   'centralStationRoute': { via: 'Manneken Pis', links: [leg('50.8455802,4.3567358', manneken), leg(manneken, zinneke)] },
-  'jeannekeRoute': { via: 'Rue de la Bourse', links: [leg(zinneke, bourse), leg(bourse, '50.8485237,4.3541145')] },
+  // End just before the fountain so Valhalla does not snap to the gate behind it.
+  'jeannekeRoute': { links: [leg(zinneke, '50.84850,4.35409', 'fossgis_valhalla_foot')] },
   'topicRoute': { links: [leg(zinneke, manneken)] },
   'publicTransport': { links: [leg('50.8512209,4.3529692', zinneke)] },
   'train-world': { links: [leg(zinneke, '50.8777486,4.3791054')] },
