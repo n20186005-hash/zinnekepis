@@ -18,6 +18,21 @@ function viaWalk(...stops: string[]) {
   return `https://routing.openstreetmap.de/?hl=en&profile=2&${locations}`;
 }
 
+// Keep the route on the public footways approaching Place Royale.
+const royaleFootway = [
+  '50.848798,4.345684',
+  '50.846858,4.347095',
+  '50.845572,4.350807',
+  '50.844516,4.354184',
+  '50.844147,4.357620',
+  '50.842322,4.359272',
+] as const;
+
+function graphHopperWalk(...stops: string[]) {
+  const points = stops.map(stop => `point=${encodeURIComponent(stop)}`).join('&');
+  return `https://graphhopper.com/maps/?${points}&profile=foot`;
+}
+
 type Walk = { links: [string] } | { links: [string, string]; via: string; oneClick?: string };
 export const walkingRoutes: Partial<Record<string, Walk>> = {
   'grandPlaceRoute': { oneClick: viaWalk('50.8466827,4.3525588', bourse, zinneke), via: 'Rue de la Bourse', links: [leg('50.8466827,4.3525588', bourse), leg(bourse, zinneke)] },
@@ -70,12 +85,12 @@ export const walkingRoutes: Partial<Record<string, Walk>> = {
   'notre-dame-aux-riches-claires': { links: [leg(zinneke, '50.8471122,4.3462502')] },
   'sainte-catherine-church': { links: [leg(zinneke, '50.8507039,4.348117')] },
   'evere-mill-and-food-museum': { links: [leg(zinneke, '50.8730644,4.3952618')] },
-  'art-and-history-museum': { via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8393673,4.3915826')] },
+  'art-and-history-museum': { oneClick: graphHopperWalk(...royaleFootway, '50.839370,4.391580'), via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8393673,4.3915826')] },
   'atomium': { links: [leg(zinneke, '50.8950214,4.3414208')] },
   'horta-museum': { oneClick: viaWalk(zinneke, halle, '50.8242043,4.3555594'), via: 'Porte de Hal', links: [leg(zinneke, halle), leg(halle, '50.8242043,4.3555594')] },
   'saint-nicholas-church': { oneClick: viaWalk(zinneke, bourse, '50.8477724,4.3516566'), via: 'Rue de la Bourse', links: [leg(zinneke, bourse), leg(bourse, '50.8477724,4.3516566')] },
-  'leopold-park': { via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8401842,4.3792659')] },
-  'cauchie-house': { via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8384342,4.3953451')] },
+  'leopold-park': { oneClick: graphHopperWalk(...royaleFootway, '50.840180,4.379270'), via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8401842,4.3792659')] },
+  'cauchie-house': { oneClick: graphHopperWalk(...royaleFootway, '50.838430,4.395350'), via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8384342,4.3953451')] },
   'magritte-museum': { links: [leg(zinneke, '50.842292,4.3587528', 'fossgis_valhalla_foot')] },
   'mont-des-arts': { links: [leg(zinneke, '50.8436836,4.3569956', 'fossgis_valhalla_foot')] },
   'design-museum-brussels': { links: [leg(zinneke, '50.8976825,4.3412018', 'fossgis_valhalla_foot')] },
@@ -84,7 +99,7 @@ export const walkingRoutes: Partial<Record<string, Walk>> = {
   'kbr-museum': { links: [leg(zinneke, '50.8433024,4.3570265', 'fossgis_valhalla_foot')] },
   'villa-empain': { oneClick: viaWalk(zinneke, halle, '50.8075312,4.3844618'), via: 'Porte de Hal', links: [leg(zinneke, halle), leg(halle, '50.8075312,4.3844618')] },
   'egmont-park': { links: [leg(zinneke, '50.8380975,4.3555517')] },
-  'brussels-park': { via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8428366,4.3627305')] },
+  'brussels-park': { oneClick: graphHopperWalk(...royaleFootway, '50.842840,4.362730'), via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8428366,4.3627305')] },
   'autrique-house': { links: [leg(zinneke, '50.8632479,4.3731589')] },
   'congress-column': { oneClick: viaWalk(zinneke, bourse, '50.850112,4.3634532'), via: 'Rue de la Bourse', links: [leg(zinneke, bourse), leg(bourse, '50.850112,4.3634532')] },
   'koekelberg-basilica': { links: [leg(zinneke, '50.866906,4.316516')] },
@@ -102,5 +117,5 @@ export const walkingRoutes: Partial<Record<string, Walk>> = {
   'halles-saint-gery': { links: [leg(zinneke, '50.8481152,4.3474467')] },
   'wiels': { links: [leg(zinneke, '50.8243791,4.3259616')] },
   'museum-of-illusions-brussels': { links: [leg(zinneke, '50.850661,4.3535691')] },
-  'magritte-ticket-desk': { via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8415295,4.358156')] },
+  'magritte-ticket-desk': { oneClick: graphHopperWalk(...royaleFootway, '50.841530,4.358160'), via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8415295,4.358156')] },
 };
