@@ -61,7 +61,17 @@ export const walkingRoutes: Partial<Record<string, Walk>> = {
   'autoworld-brussels': { oneClick: viaWalk(zinneke, bourse, '50.8399228,4.3937344'), via: 'Rue de la Bourse', links: [leg(zinneke, bourse), leg(bourse, '50.8399228,4.3937344')] },
   'choco-story-brussels': { links: [leg(zinneke, '50.8453051,4.3501321')] },
   'halle-gate': { links: [leg(zinneke, halle)] },
-  'brussels-tram-museum': { via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8313471,4.4334295')] },
+  'brussels-tram-museum': {
+    oneClick: graphHopperWalk(
+      ...royaleFootway,
+      '50.8312765,4.4332247', // Turn off the sidewalk at the visitor approach.
+      '50.83128,4.4333371',
+      '50.8312207,4.4333954',
+      '50.8313471,4.4334295',
+    ),
+    via: 'Place Royale',
+    links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8313471,4.4334295')],
+  },
   'notre-dame-de-bon-secours': { links: [leg(zinneke, '50.8455279,4.3474891')] },
   'royal-palace-brussels': { links: [leg(zinneke, '50.84248,4.36265', 'fossgis_valhalla_foot')] },
   'kanal-centre-pompidou': { links: [leg(zinneke, '50.8585822,4.3479352', 'graphhopper_foot')] },

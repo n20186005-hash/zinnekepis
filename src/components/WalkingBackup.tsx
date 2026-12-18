@@ -60,10 +60,16 @@ const notes: Partial<Record<string, Record<Locale, string>>> = {
     zh: '穿过步行广场，走到 11 号 Autoworld 游客入口，避开车辆道闸。',
   },
   'house-of-european-history': {
-    en: 'Inside Leopold Park, follow the House of European History signs to the visitor entrance at Rue Belliard 135.',
-    fr: 'Dans le parc Léopold, suivez les panneaux de la Maison de l’histoire européenne jusqu’à l’entrée du public, rue Belliard 135.',
-    nl: 'Volg in het Leopoldpark de borden naar de bezoekersingang van het Huis van de Europese geschiedenis, Belliardstraat 135.',
-    zh: '进入利奥波德公园后，按欧洲历史之家标志走到 Rue Belliard 135 号游客入口。',
+    en: 'Enter Leopold Park at the gate opposite Place Jean Rey. Follow the park path to the central entrance of the Eastman building at Rue Belliard 135. The turning near number 133 leads to the accessible parking spaces.',
+    fr: 'Entrez dans le parc Léopold par la grille en face de la place Jean Rey. Suivez le chemin du parc jusqu’à l’entrée centrale du bâtiment Eastman, au 135 rue Belliard. Le virage près du nº 133 mène aux places de stationnement réservées.',
+    nl: 'Ga het Leopoldpark in via het hek tegenover het Jean Reyplein. Volg het parkpad naar de centrale ingang van het Eastmangebouw aan de Belliardstraat 135. De afslag bij nummer 133 leidt naar de parkeerplaatsen voor bezoekers met beperkte mobiliteit.',
+    zh: '从 Place Jean Rey 对面的园门进入利奥波德公园，沿园内步道走到 Rue Belliard 135 号 Eastman 大楼中央的游客入口。约 133 号的转入口通往无障碍停车位。',
+  },
+  'brussels-tram-museum': {
+    en: 'At the Rue du Leybeek corner, follow the museum’s pedestrian path to the entrance at Avenue de Tervuren 364B. Look for the bicycle racks near the entrance and check the museum calendar before setting out.',
+    fr: 'À l’angle de la rue du Leybeek, suivez le chemin piéton du musée jusqu’à l’entrée, avenue de Tervueren 364B. Repérez les arceaux à vélos près de l’entrée et consultez le calendrier du musée avant de partir.',
+    nl: 'Volg op de hoek met de Leybeekstraat het voetpad van het museum naar de ingang aan de Tervurenlaan 364B. Let op de fietsenstalling bij de ingang en bekijk vóór vertrek de openingskalender.',
+    zh: '从 Rue du Leybeek 街角沿馆方人行通道走到 Avenue de Tervuren 364B 游客入口。入口旁有自行车架，出发前请查看馆方开放日历。',
   },
   'mini-europe': {
     en: 'During opening hours, follow the pedestrian signs through Bruparck to the Mini-Europe gate. Avoid the car parks.',
