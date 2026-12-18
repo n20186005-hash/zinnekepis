@@ -15,6 +15,13 @@ const instructions = {
   zh: ['先走到', '从', '现场购票处（Rue de la Régence 3）'],
 };
 
+const routeOptions = {
+  en: ['Open the full walk with OpenStreetMap', 'Open as two separate walks'],
+  fr: ['Ouvrir le trajet complet sur OpenStreetMap', 'Ouvrir les deux étapes séparément'],
+  nl: ['Open de volledige wandelroute op OpenStreetMap', 'Open de twee delen afzonderlijk'],
+  zh: ['用 OpenStreetMap 一键打开完整步行路线', '分两段打开步行路线'],
+};
+
 const notes: Partial<Record<string, Record<Locale, string>>> = {
   grandPlaceRoute: {
     en: 'Start on Grand Place. Follow Rue de la Bourse outside the building, then continue to Het Zinneke.',
@@ -84,17 +91,30 @@ export default function WalkingBackup({ destination, locale }: { destination: st
   const [first, second, tickets] = instructions[locale];
   const note = notes[destination]?.[locale];
   const link = 'inline-block py-1 font-medium underline underline-offset-4';
+  const steps = 'via' in walk && (
+    <ol className="list-decimal pl-5">
+      <li><a className={link} href={walk.links[0]}>{first} {walk.via}</a></li>
+      <li><a className={link} href={walk.links[1]}>{second} {walk.via}{locale === 'zh' && ' 继续走'}</a></li>
+    </ol>
+  );
   return (
     <div className="space-y-2 border-l-2 pl-4 text-sm leading-relaxed">
       {destination === 'magritte-ticket-desk' && <p className="font-semibold">{tickets}</p>}
       {'via' in walk ? (
-        <>
-          <p className="font-medium">{labels[locale][0]}</p>
-          <ol className="list-decimal pl-5">
-            <li><a className={link} href={walk.links[0]}>{first} {walk.via}</a></li>
-            <li><a className={link} href={walk.links[1]}>{second} {walk.via}{locale === 'zh' && ' 继续走'}</a></li>
-          </ol>
-        </>
+        walk.oneClick ? (
+          <>
+            <a className={link} href={walk.oneClick}>{routeOptions[locale][0]}</a>
+            <details>
+              <summary className="cursor-pointer py-1">{routeOptions[locale][1]}</summary>
+              {steps}
+            </details>
+          </>
+        ) : (
+          <>
+            <p className="font-medium">{labels[locale][0]}</p>
+            {steps}
+          </>
+        )
       ) : (
         <a className={link} href={walk.links[0]}>{labels[locale][0]}</a>
       )}
