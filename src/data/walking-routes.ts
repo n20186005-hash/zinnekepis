@@ -33,7 +33,7 @@ function graphHopperWalk(...stops: string[]) {
   return `https://graphhopper.com/maps/?${points}&profile=foot`;
 }
 
-type Walk = { links: [string] } | { links: [string, string]; via: string; oneClick?: string };
+type Walk = { links: [string] } | { links: [string, string]; via: string; oneClick?: string; gpx?: string };
 export const walkingRoutes: Partial<Record<string, Walk>> = {
   'grandPlaceRoute': { oneClick: viaWalk('50.8466827,4.3525588', bourse, zinneke), via: 'Rue de la Bourse', links: [leg('50.8466827,4.3525588', bourse), leg(bourse, zinneke)] },
   'centralStationRoute': { oneClick: viaWalk('50.8455802,4.3567358', manneken, zinneke), via: 'Manneken Pis', links: [leg('50.8455802,4.3567358', manneken), leg(manneken, zinneke)] },
@@ -43,7 +43,11 @@ export const walkingRoutes: Partial<Record<string, Walk>> = {
   'publicTransport': { links: [leg('50.8512209,4.3529692', zinneke)] },
   'train-world': { links: [leg(zinneke, '50.8777486,4.3791054')] },
   'place-des-martyrs': { links: [leg(zinneke, '50.8517697,4.3562042')] },
-  'museum-of-natural-sciences': { via: 'Place Royale', links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8364796,4.3761946')] },
+  'museum-of-natural-sciences': {
+    gpx: '/api/walks/natural-sciences.gpx',
+    via: 'Place Royale',
+    links: [leg(zinneke, royale, 'fossgis_valhalla_foot'), leg(royale, '50.8364796,4.3761946')],
+  },
   'grand-place': { oneClick: viaWalk(zinneke, bourse, '50.8466827,4.3525588'), via: 'Rue de la Bourse', links: [leg(zinneke, bourse), leg(bourse, '50.8466827,4.3525588')] },
   'grand-hospice': { links: [leg(zinneke, '50.8534404,4.3500962')] },
   'van-buuren-museum-and-gardens': { oneClick: viaWalk(zinneke, halle, '50.810078,4.3539145'), via: 'Porte de Hal', links: [leg(zinneke, halle), leg(halle, '50.810078,4.3539145')] },

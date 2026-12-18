@@ -1,5 +1,6 @@
 import { walkingRoutes } from '@/data/walking-routes';
 import type { Locale } from '@/i18n/routing';
+import { SITE_URL } from '@/lib/site';
 
 const labels = {
   en: ['Walk with OpenStreetMap', 'Show the main entrance'],
@@ -20,6 +21,13 @@ const routeOptions = {
   fr: ['Ouvrir le trajet complet sur OpenStreetMap', 'Ouvrir les deux étapes séparément'],
   nl: ['Open de volledige wandelroute op OpenStreetMap', 'Open de twee delen afzonderlijk'],
   zh: ['用 OpenStreetMap 一键打开完整步行路线', '分两段打开步行路线'],
+};
+
+const downloadTrack = {
+  en: 'Download GPX for a walking app',
+  fr: 'Télécharger le GPX pour une application de randonnée',
+  nl: 'GPX downloaden voor een wandelapp',
+  zh: '下载 GPX 供步行导航应用使用',
 };
 
 const notes: Partial<Record<string, Record<Locale, string>>> = {
@@ -48,10 +56,10 @@ const notes: Partial<Record<string, Record<Locale, string>>> = {
     zh: '从 Rue des Bouchers 转入 Impasse de la Fidélité。喷泉在右手边，走到巷尾铁门前就能看到。',
   },
   'museum-of-natural-sciences': {
-    en: 'Coming from Rue Wiertz, turn left at 29 Rue Vautier. Take the paved footpath before the parking barrier. The route ends here. Follow the pedestrian signs for the last 20 metres to the main entrance by the dinosaur.',
-    fr: 'En venant de la rue Wiertz, tournez à gauche au 29 rue Vautier. Prenez le chemin pavé avant la barrière du parking. Le guidage s’arrête là. Suivez les panneaux piétons sur les 20 derniers mètres jusqu’à l’entrée principale près du dinosaure.',
-    nl: 'Kom je uit de Wiertzstraat, sla dan linksaf bij Vautierstraat 29. Neem het verharde voetpad vóór de slagboom. Hier stopt de route. Volg de laatste 20 meter de voetgangersborden naar de hoofdingang bij het dinosaurusbeeld.',
-    zh: '从 Rue Wiertz 方向沿 Rue Vautier 走到 29 号，左转后在停车道闸前走铺装人行道。导航在此结束，最后约 20 米按行人标志走到恐龙雕像旁的正门。',
+    en: 'From Rue Wiertz, turn left at 29 Rue Vautier and take the paved footpath before the parking barrier. The GPX track follows the pedestrian signs for the last 20 metres to the main entrance by the dinosaur. Tap the location button in gpx.studio to see where you are on the map.',
+    fr: 'En venant de la rue Wiertz, tournez à gauche au 29 rue Vautier et prenez le chemin pavé avant la barrière du parking. Sur les 20 derniers mètres, la trace GPX suit les panneaux piétons jusqu’à l’entrée principale près du dinosaure. Touchez le bouton de localisation dans gpx.studio pour vous situer sur la carte.',
+    nl: 'Sla vanaf de Wiertzstraat bij Vautierstraat 29 linksaf en neem het verharde voetpad vóór de slagboom. De GPX-route volgt de laatste 20 meter de voetgangersborden tot de hoofdingang bij het dinosaurusbeeld. Tik in gpx.studio op de locatieknop om te zien waar je bent op de kaart.',
+    zh: '从 Rue Wiertz 方向沿 Rue Vautier 走到 29 号，左转后在停车道闸前走铺装人行道。GPX 轨迹沿最后约 20 米的行人标志走到恐龙雕像旁的正门。点击 gpx.studio 的定位按钮可在地图上查看当前位置。',
   },
   'autoworld-brussels': {
     en: 'Cross the pedestrian esplanade to the Autoworld entrance at number 11. Stay clear of the vehicle barriers.',
@@ -97,6 +105,13 @@ export default function WalkingBackup({ destination, locale }: { destination: st
   const [first, second, tickets] = instructions[locale];
   const note = notes[destination]?.[locale];
   const link = 'inline-block py-1 font-medium underline underline-offset-4';
+  const gpx = 'via' in walk ? walk.gpx : undefined;
+  const trackViewer = gpx && `https://gpx.studio${locale === 'en' ? '' : '/' + locale}/embed?options=${encodeURIComponent(JSON.stringify({
+    files: [SITE_URL + gpx],
+    basemap: 'openStreetMap',
+    elevation: { show: false, height: 0 },
+    directionMarkers: true,
+  }))}`;
   const steps = 'via' in walk && (
     <ol className="list-decimal pl-5">
       <li><a className={link} href={walk.links[0]}>{first} {walk.via}</a></li>
@@ -107,9 +122,10 @@ export default function WalkingBackup({ destination, locale }: { destination: st
     <div className="space-y-2 border-l-2 pl-4 text-sm leading-relaxed">
       {destination === 'magritte-ticket-desk' && <p className="font-semibold">{tickets}</p>}
       {'via' in walk ? (
-        walk.oneClick ? (
+        (trackViewer || walk.oneClick) ? (
           <>
-            <a className={link} href={walk.oneClick}>{routeOptions[locale][0]}</a>
+            <a className={link} href={trackViewer || walk.oneClick}>{routeOptions[locale][0]}</a>
+            {gpx && <p><a className={link} href={gpx} download>{downloadTrack[locale]}</a></p>}
             <details>
               <summary className="cursor-pointer py-1">{routeOptions[locale][1]}</summary>
               {steps}
